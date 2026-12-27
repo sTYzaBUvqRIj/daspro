@@ -1,0 +1,1000 @@
+Semen|Semen Tonasa PCC|3 Kg, kemasan praktis untuk perbaikan ringan|15000
+Cat|Cat Nippon Anti Bocor 4 Kg|Warna Putih, pelapis kedap air elastis anti rembes|233000
+Keramik|Keramik Mulia 50x50|Terrazzo Matte, lantai rumah modern presisi, 1 dus|144000
+Sanitasi|Floor Drain San-Ei V2|Stainless, saringan pembuangan anti kecoa bau|32000
+Elektronik|Saklar Bosch Pro|Inbow, saklar tanam ganda bahan tahan panas|29000
+Semen|Semen Padang PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|33000
+Cat|Cat Propan Interior 25 Kg|Warna Hijau, cat tembok galon besar hemat proyek|770000
+Keramik|Keramik Asia Tile 60x60|Kayu Glossy, granit lantai mewah ukuran besar, 1 dus|166000
+Sanitasi|Pipa PVC INA V2|4 Inch, panjang 4 meter tipe AW tebal tahan|110000
+Elektronik|Kabel NYM Philips Plus|2x1.5mm, tembaga murni panjang 50 meter per roll|394000
+Semen|Semen Tonasa PCC|1 Kg, kemasan eceran untuk tambalan kecil|8000
+Cat|Cat No Drop Dasar 5 Kg|Warna Krem, cat alkali sealer sebelum cat utama|203000
+Keramik|Keramik Ikad 30x30|Marmer Matte, lantai teras dan ruang serbaguna, 1 dus|74000
+Sanitasi|Kloset Duduk Penguin V2|Keramik, putih dual flush hemat air standar SNI|2345000
+Elektronik|MCB Listrik Schneider Plus|10A, pengaman korsleting arus 1 fasa 2200VA|54000
+Semen|Semen Bosowa Perekat|25 Kg, khusus pasang keramik dan granit lantai|115000
+Cat|Cat Dulux Interior 1 Kg|Warna Hijau, cat tembok dalam cepat kering|72000
+Keramik|Keramik KIA 30x30|Marmer Matte, lantai teras dan ruang serbaguna, 1 dus|57000
+Sanitasi|Pipa PVC Paloma Eco|4 Inch, panjang 4 meter tipe AW tebal tahan|240000
+Elektronik|Saklar Sekai Plus|Inbow, saklar tanam ganda bahan tahan panas|32000
+Semen|Semen Padang PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|28000
+Cat|Cat Dulux Interior 25 Kg|Warna Abu Muda, cat tembok galon besar hemat proyek|566000
+Keramik|Keramik Mulia 60x60|Minimalis Glossy, granit lantai mewah ukuran besar, 1 dus|228000
+Sanitasi|Kloset Jongkok Wasser V2|Keramik, putih porselen kuat dan mudah dibersih|520000
+Elektronik|Kabel NYM Panasonic Pro|2x1.5mm, tembaga murni panjang 50 meter per roll|269000
+Semen|Semen Garuda Acian|40 Kg, hasil halus tahan retak rambut dinding|97000
+Cat|Cat Mowilex Anti Bocor 4 Kg|Warna Coklat, pelapis kedap air elastis anti rembes|222000
+Keramik|Keramik Arwana 60x60|Polos Glossy, granit lantai mewah ukuran besar, 1 dus|146000
+Sanitasi|Tangki Air Wasser Lux|500 Liter, polietilen anti lumut dan anti UV|1220000
+Elektronik|MCB Listrik Schneider Plus|10A, pengaman korsleting arus 1 fasa 2200VA|54000
+Semen|Semen Tonasa Acian|40 Kg, hasil halus tahan retak rambut dinding|89000
+Cat|Cat Catylac Interior 5 Kg|Warna Biru, cat tembok dalam daya tutup tinggi|143000
+Keramik|Keramik Arwana 60x60|Minimalis Glossy, granit lantai mewah ukuran besar, 1 dus|245000
+Sanitasi|Kloset Jongkok Wavin Pro|Keramik, putih porselen kuat dan mudah dibersih|410000
+Elektronik|Kabel NYM Schneider Eco|3x2.5mm, tembaga murni isi 3 panjang 50 meter|742000
+Semen|Semen Tiga Roda OPC|50 Kg, mutu tinggi untuk konstruksi berat|69000
+Cat|Cat Nippon Interior 1 Kg|Warna Hijau, cat tembok dalam cepat kering|57000
+Keramik|Keramik KIA 30x30|Kayu Matte, lantai teras dan ruang serbaguna, 1 dus|86000
+Sanitasi|Floor Drain Rucika V2|Stainless, saringan pembuangan anti kecoa bau|87000
+Elektronik|MCB Listrik Makita SNI|10A, pengaman korsleting arus 1 fasa 2200VA|85000
+Semen|Semen Putih OPC|50 Kg, mutu tinggi untuk konstruksi berat|84000
+Cat|Cat Catylac Eksterior 20 Kg|Warna Coklat, pelindung dinding luar tahan lama|1005000
+Keramik|Keramik Mulia 50x50|Minimalis Matte, lantai rumah modern presisi, 1 dus|130000
+Sanitasi|Wastafel Rucika Pro|Keramik, model gantung dinding lengkap bracket|685000
+Elektronik|Kabel NYM Panasonic Plus|2x1.5mm, tembaga murni panjang 50 meter per roll|399000
+Semen|Semen Bosowa Perekat|25 Kg, khusus pasang keramik dan granit lantai|102000
+Cat|Cat Vinilex Anti Bocor 4 Kg|Warna Abu Muda, pelapis kedap air elastis anti rembes|227000
+Keramik|Keramik Uno 40x40|Batu Alam Glossy, lantai ruang tamu mengkilap, 1 dus|97000
+Sanitasi|Kloset Duduk Royal Lux|Keramik, putih dual flush hemat air standar SNI|2785000
+Elektronik|Exhaust Fan Eterna HD|10 Inch, sirkulasi udara ruangan tidak berisik|356000
+Semen|Semen Bosowa Perekat|25 Kg, khusus pasang keramik dan granit lantai|129000
+Cat|Cat Propan Interior 5 Kg|Warna Krem, cat tembok dalam daya tutup tinggi|194000
+Keramik|Keramik Arwana 50x50|Terrazzo Matte, lantai rumah modern presisi, 1 dus|118000
+Sanitasi|Kloset Jongkok Penguin Std|Keramik, putih porselen kuat dan mudah dibersih|455000
+Elektronik|Kabel NYM Sekai SNI|3x2.5mm, tembaga murni isi 3 panjang 50 meter|668000
+Semen|Semen Tiga Roda Plester|40 Kg, daya rekat tinggi untuk pasangan bata|77000
+Cat|Cat Dulux Kayu Besi 1 Kg|Warna Coklat, hasil kilap anti karat dan tahan gores|104000
+Keramik|Keramik Asia Tile 40x40|Terrazzo Glossy, lantai ruang tamu mengkilap, 1 dus|106000
+Sanitasi|Shower Set Royal Eco|Stainless, selang 1.5m tekanan air stabil halus|390000
+Elektronik|Pompa Air Panasonic Eco|125 Watt, pompa sumur dangkal otomatis daya kuat|899000
+Semen|Semen Padang Plester|40 Kg, daya rekat tinggi untuk pasangan bata|80000
+Cat|Cat Catylac Kayu Besi 1 Kg|Warna Coklat, hasil kilap anti karat dan tahan gores|73000
+Keramik|Keramik Arwana 40x40|Terrazzo Glossy, lantai ruang tamu mengkilap, 1 dus|65000
+Sanitasi|Wastafel Rucika Pro|Keramik, model gantung dinding lengkap bracket|815000
+Elektronik|Stop Kontak Shimizu SNI|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|100000
+Semen|Semen Conch PCC|40 Kg, kuat untuk cor beton dan struktur umum|57000
+Cat|Cat Vinilex Interior 1 Kg|Warna Putih, cat tembok dalam cepat kering|46000
+Keramik|Keramik Habitat 40x40|Minimalis Glossy, lantai ruang tamu mengkilap, 1 dus|93000
+Sanitasi|Tangki Air Paloma V2|500 Liter, polietilen anti lumut dan anti UV|1035000
+Elektronik|Lampu LED Shimizu Eco|18 Watt, cahaya putih terang untuk ruang luas|35000
+Semen|Semen Conch Plester|40 Kg, daya rekat tinggi untuk pasangan bata|76000
+Cat|Cat Avian Interior 5 Kg|Warna Krem, cat tembok dalam daya tutup tinggi|115000
+Keramik|Keramik Platinum 20x20|Terrazzo Kasar, anti slip untuk lantai kamar mandi, 1 dus|66000
+Sanitasi|Kloset Jongkok Paloma Std|Keramik, putih porselen kuat dan mudah dibersih|455000
+Elektronik|Lampu LED Hannochs HD|18 Watt, cahaya putih terang untuk ruang luas|91000
+Semen|Semen Tonasa PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|36000
+Cat|Cat Nippon Kayu Besi 1 Kg|Warna Putih, hasil kilap anti karat dan tahan gores|74000
+Keramik|Keramik Habitat 50x50|Polos Matte, lantai rumah modern presisi, 1 dus|101000
+Sanitasi|Kran Air Wasser Eco|Kuningan, finishing chrome 1/2 inch anti karat|135000
+Elektronik|MCB Listrik Bosch HD|10A, pengaman korsleting arus 1 fasa 2200VA|109000
+Semen|Semen Conch PCC|40 Kg, kuat untuk cor beton dan struktur umum|64000
+Cat|Cat Vinilex Dasar 5 Kg|Warna Coklat, cat alkali sealer sebelum cat utama|156000
+Keramik|Keramik Habitat 60x60|Kayu Glossy, granit lantai mewah ukuran besar, 1 dus|286000
+Sanitasi|Kloset Jongkok Paloma Eco|Keramik, putih porselen kuat dan mudah dibersih|345000
+Elektronik|Stop Kontak Makita Pro|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|99000
+Semen|Semen Dynamix PCC|3 Kg, kemasan praktis untuk perbaikan ringan|26000
+Cat|Cat Avian Interior 1 Kg|Warna Abu Muda, cat tembok dalam cepat kering|54000
+Keramik|Keramik Uno 40x40|Polos Glossy, lantai ruang tamu mengkilap, 1 dus|103000
+Sanitasi|Kloset Jongkok Paloma Std|Keramik, putih porselen kuat dan mudah dibersih|425000
+Elektronik|MCB Listrik Philips Eco|10A, pengaman korsleting arus 1 fasa 2200VA|98000
+Semen|Semen Gresik PCC|1 Kg, kemasan eceran untuk tambalan kecil|7000
+Cat|Cat Jotun Interior 1 Kg|Warna Krem, cat tembok dalam cepat kering|74000
+Keramik|Keramik Milan 25x40|Minimalis Glossy, keramik dinding dapur dan kamar mandi, 1 dus|58000
+Sanitasi|Kloset Jongkok Paloma Pro|Keramik, putih porselen kuat dan mudah dibersih|270000
+Elektronik|Lampu LED Shimizu Pro|18 Watt, cahaya putih terang untuk ruang luas|73000
+Semen|Semen Gresik PCC|40 Kg, kuat untuk cor beton dan struktur umum|61000
+Cat|Cat Nippon Dasar 5 Kg|Warna Gading, cat alkali sealer sebelum cat utama|142000
+Keramik|Keramik Habitat 30x30|Minimalis Matte, lantai teras dan ruang serbaguna, 1 dus|88000
+Sanitasi|Kran Air San-Ei Lux|Kuningan, finishing chrome 1/2 inch anti karat|100000
+Elektronik|Stop Kontak Hannochs Plus|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|61000
+Semen|Semen Gresik Plester|40 Kg, daya rekat tinggi untuk pasangan bata|74000
+Cat|Cat Jotun Dasar 5 Kg|Warna Hitam, cat alkali sealer sebelum cat utama|202000
+Keramik|Keramik Ikad 30x30|Batu Alam Matte, lantai teras dan ruang serbaguna, 1 dus|64000
+Sanitasi|Pipa PVC San-Ei V2|4 Inch, panjang 4 meter tipe AW tebal tahan|220000
+Elektronik|Saklar Schneider SNI|Inbow, saklar tanam ganda bahan tahan panas|27000
+Semen|Mortar Utama PCC|40 Kg, kuat untuk cor beton dan struktur umum|64000
+Cat|Cat Propan Anti Bocor 4 Kg|Warna Putih, pelapis kedap air elastis anti rembes|252000
+Keramik|Keramik Platinum 50x50|Polos Matte, lantai rumah modern presisi, 1 dus|95000
+Sanitasi|Shower Set Paloma V2|Stainless, selang 1.5m tekanan air stabil halus|445000
+Elektronik|Kabel NYM Hannochs Plus|3x2.5mm, tembaga murni isi 3 panjang 50 meter|532000
+Semen|Semen Tonasa Perekat|25 Kg, khusus pasang keramik dan granit lantai|107000
+Cat|Cat Nippon Interior 25 Kg|Warna Krem, cat tembok galon besar hemat proyek|649000
+Keramik|Keramik Habitat 30x30|Polos Matte, lantai teras dan ruang serbaguna, 1 dus|60000
+Sanitasi|Shower Set Onda Lux|Stainless, selang 1.5m tekanan air stabil halus|235000
+Elektronik|Exhaust Fan Makita HD|10 Inch, sirkulasi udara ruangan tidak berisik|399000
+Semen|Semen Gresik OPC|50 Kg, mutu tinggi untuk konstruksi berat|80000
+Cat|Cat Propan Interior 1 Kg|Warna Putih, cat tembok dalam cepat kering|44000
+Keramik|Keramik Ikad 30x30|Batu Alam Matte, lantai teras dan ruang serbaguna, 1 dus|53000
+Sanitasi|Pipa PVC Rucika Std|4 Inch, panjang 4 meter tipe AW tebal tahan|220000
+Elektronik|Lampu LED Schneider Pro|18 Watt, cahaya putih terang untuk ruang luas|87000
+Semen|Semen Bosowa OPC|50 Kg, mutu tinggi untuk konstruksi berat|68000
+Cat|Cat Dulux Eksterior 2.5 Kg|Warna Coklat, tahan cuaca panas hujan dan anti jamur|182000
+Keramik|Keramik Mulia 20x20|Minimalis Kasar, anti slip untuk lantai kamar mandi, 1 dus|69000
+Sanitasi|Pipa PVC Toto Pro|4 Inch, panjang 4 meter tipe AW tebal tahan|215000
+Elektronik|Stop Kontak Makita HD|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|44000
+Semen|Semen Dynamix OPC|50 Kg, mutu tinggi untuk konstruksi berat|76000
+Cat|Cat Catylac Interior 5 Kg|Warna Gading, cat tembok dalam daya tutup tinggi|194000
+Keramik|Keramik Arwana 50x50|Kayu Matte, lantai rumah modern presisi, 1 dus|86000
+Sanitasi|Floor Drain INA Std|Stainless, saringan pembuangan anti kecoa bau|47000
+Elektronik|Lampu LED Broco HD|12 Watt, cahaya putih terang hemat listrik 85%|50000
+Semen|Semen Conch OPC|50 Kg, mutu tinggi untuk konstruksi berat|81000
+Cat|Cat Jotun Interior 25 Kg|Warna Coklat, cat tembok galon besar hemat proyek|481000
+Keramik|Keramik Uno 20x20|Kayu Kasar, anti slip untuk lantai kamar mandi, 1 dus|51000
+Sanitasi|Shower Set INA Eco|Stainless, selang 1.5m tekanan air stabil halus|275000
+Elektronik|Lampu LED Philips Eco|12 Watt, cahaya putih terang hemat listrik 85%|32000
+Semen|Semen Garuda PCC|40 Kg, kuat untuk cor beton dan struktur umum|68000
+Cat|Cat Jotun Eksterior 20 Kg|Warna Biru, pelindung dinding luar tahan lama|1205000
+Keramik|Keramik Arwana 20x20|Kayu Kasar, anti slip untuk lantai kamar mandi, 1 dus|58000
+Sanitasi|Pipa PVC Rucika Std|4 Inch, panjang 4 meter tipe AW tebal tahan|230000
+Elektronik|Lampu LED Sekai Eco|18 Watt, cahaya putih terang untuk ruang luas|95000
+Semen|Semen Tiga Roda Acian|40 Kg, hasil halus tahan retak rambut dinding|110000
+Cat|Cat Dulux Eksterior 2.5 Kg|Warna Hijau, tahan cuaca panas hujan dan anti jamur|208000
+Keramik|Keramik Milan 50x50|Kayu Matte, lantai rumah modern presisi, 1 dus|113000
+Sanitasi|Floor Drain Rucika V2|Stainless, saringan pembuangan anti kecoa bau|77000
+Elektronik|Lampu LED Shimizu SNI|12 Watt, cahaya putih terang hemat listrik 85%|24000
+Semen|Semen Bosowa Plester|40 Kg, daya rekat tinggi untuk pasangan bata|93000
+Cat|Cat Dulux Eksterior 2.5 Kg|Warna Krem, tahan cuaca panas hujan dan anti jamur|226000
+Keramik|Keramik Asia Tile 50x50|Batu Alam Matte, lantai rumah modern presisi, 1 dus|114000
+Sanitasi|Kloset Duduk Onda Eco|Keramik, putih dual flush hemat air standar SNI|1955000
+Elektronik|Lampu LED Hannochs Eco|18 Watt, cahaya putih terang untuk ruang luas|89000
+Semen|Semen Conch OPC|50 Kg, mutu tinggi untuk konstruksi berat|79000
+Cat|Cat Jotun Kayu Besi 1 Kg|Warna Gading, hasil kilap anti karat dan tahan gores|76000
+Keramik|Keramik KIA 50x50|Kayu Matte, lantai rumah modern presisi, 1 dus|90000
+Sanitasi|Floor Drain San-Ei Pro|Stainless, saringan pembuangan anti kecoa bau|87000
+Elektronik|Kabel NYM Shimizu Eco|3x2.5mm, tembaga murni isi 3 panjang 50 meter|718000
+Semen|Semen Bosowa Perekat|25 Kg, khusus pasang keramik dan granit lantai|119000
+Cat|Cat Dulux Interior 5 Kg|Warna Hitam, cat tembok dalam daya tutup tinggi|183000
+Keramik|Keramik Ikad 25x40|Polos Glossy, keramik dinding dapur dan kamar mandi, 1 dus|83000
+Sanitasi|Wastafel Wavin V2|Keramik, model gantung dinding lengkap bracket|910000
+Elektronik|Stop Kontak Shimizu SNI|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|96000
+Semen|Semen Padang OPC|50 Kg, mutu tinggi untuk konstruksi berat|83000
+Cat|Cat Catylac Eksterior 2.5 Kg|Warna Abu Muda, tahan cuaca panas hujan dan anti jamur|159000
+Keramik|Keramik Platinum 40x40|Terrazzo Glossy, lantai ruang tamu mengkilap, 1 dus|86000
+Sanitasi|Tangki Air Rucika Lux|500 Liter, polietilen anti lumut dan anti UV|1070000
+Elektronik|Lampu LED Philips SNI|12 Watt, cahaya putih terang hemat listrik 85%|47000
+Semen|Semen Tonasa PCC|40 Kg, kuat untuk cor beton dan struktur umum|61000
+Cat|Cat No Drop Kayu Besi 1 Kg|Warna Gading, hasil kilap anti karat dan tahan gores|95000
+Keramik|Keramik Arwana 20x20|Marmer Kasar, anti slip untuk lantai kamar mandi, 1 dus|70000
+Sanitasi|Tangki Air Rucika Lux|500 Liter, polietilen anti lumut dan anti UV|1175000
+Elektronik|Exhaust Fan Makita Plus|10 Inch, sirkulasi udara ruangan tidak berisik|469000
+Semen|Semen Padang PCC|3 Kg, kemasan praktis untuk perbaikan ringan|25000
+Cat|Cat Jotun Eksterior 2.5 Kg|Warna Krem, tahan cuaca panas hujan dan anti jamur|150000
+Keramik|Keramik Ikad 40x40|Polos Glossy, lantai ruang tamu mengkilap, 1 dus|78000
+Sanitasi|Kloset Duduk Rucika Eco|Keramik, putih dual flush hemat air standar SNI|2665000
+Elektronik|Kabel NYM Shimizu SNI|3x2.5mm, tembaga murni isi 3 panjang 50 meter|694000
+Semen|Mortar Utama OPC|50 Kg, mutu tinggi untuk konstruksi berat|85000
+Cat|Cat No Drop Eksterior 2.5 Kg|Warna Abu Muda, tahan cuaca panas hujan dan anti jamur|214000
+Keramik|Keramik Roman 50x50|Batu Alam Matte, lantai rumah modern presisi, 1 dus|102000
+Sanitasi|Shower Set Onda Eco|Stainless, selang 1.5m tekanan air stabil halus|225000
+Elektronik|Lampu LED Eterna Eco|12 Watt, cahaya putih terang hemat listrik 85%|34000
+Semen|Semen Dynamix PCC|3 Kg, kemasan praktis untuk perbaikan ringan|16000
+Cat|Cat Avian Interior 5 Kg|Warna Hijau, cat tembok dalam daya tutup tinggi|153000
+Keramik|Keramik Platinum 60x60|Batu Alam Glossy, granit lantai mewah ukuran besar, 1 dus|240000
+Sanitasi|Floor Drain Onda Pro|Stainless, saringan pembuangan anti kecoa bau|117000
+Elektronik|MCB Listrik Broco Pro|10A, pengaman korsleting arus 1 fasa 2200VA|91000
+Semen|Semen Tiga Roda Perekat|25 Kg, khusus pasang keramik dan granit lantai|119000
+Cat|Cat No Drop Eksterior 2.5 Kg|Warna Coklat, tahan cuaca panas hujan dan anti jamur|205000
+Keramik|Keramik Habitat 20x20|Marmer Kasar, anti slip untuk lantai kamar mandi, 1 dus|53000
+Sanitasi|Kloset Jongkok Royal Pro|Keramik, putih porselen kuat dan mudah dibersih|375000
+Elektronik|Pompa Air Makita SNI|125 Watt, pompa sumur dangkal otomatis daya kuat|840000
+Semen|Mortar Utama PCC|40 Kg, kuat untuk cor beton dan struktur umum|65000
+Cat|Cat Aquaproof Interior 5 Kg|Warna Hijau, cat tembok dalam daya tutup tinggi|185000
+Keramik|Keramik KIA 60x60|Kayu Glossy, granit lantai mewah ukuran besar, 1 dus|175000
+Sanitasi|Wastafel Royal Eco|Keramik, model gantung dinding lengkap bracket|870000
+Elektronik|Saklar Philips HD|Inbow, saklar tanam ganda bahan tahan panas|50000
+Semen|Semen Putih OPC|50 Kg, mutu tinggi untuk konstruksi berat|72000
+Cat|Cat Catylac Dasar 5 Kg|Warna Hijau, cat alkali sealer sebelum cat utama|196000
+Keramik|Keramik Asia Tile 40x40|Kayu Glossy, lantai ruang tamu mengkilap, 1 dus|100000
+Sanitasi|Floor Drain Onda Lux|Stainless, saringan pembuangan anti kecoa bau|67000
+Elektronik|Exhaust Fan Shimizu Plus|10 Inch, sirkulasi udara ruangan tidak berisik|423000
+Semen|Semen Gresik Acian|40 Kg, hasil halus tahan retak rambut dinding|111000
+Cat|Cat No Drop Kayu Besi 1 Kg|Warna Hijau, hasil kilap anti karat dan tahan gores|103000
+Keramik|Keramik Roman 25x40|Minimalis Glossy, keramik dinding dapur dan kamar mandi, 1 dus|61000
+Sanitasi|Pipa PVC Rucika Lux|4 Inch, panjang 4 meter tipe AW tebal tahan|210000
+Elektronik|Exhaust Fan Hannochs Plus|10 Inch, sirkulasi udara ruangan tidak berisik|330000
+Semen|Semen Bosowa OPC|50 Kg, mutu tinggi untuk konstruksi berat|66000
+Cat|Cat Nippon Eksterior 20 Kg|Warna Biru, pelindung dinding luar tahan lama|1099000
+Keramik|Keramik Mulia 20x20|Polos Kasar, anti slip untuk lantai kamar mandi, 1 dus|58000
+Sanitasi|Floor Drain Wavin V2|Stainless, saringan pembuangan anti kecoa bau|107000
+Elektronik|Lampu LED Philips Plus|12 Watt, cahaya putih terang hemat listrik 85%|64000
+Semen|Semen Garuda PCC|1 Kg, kemasan eceran untuk tambalan kecil|7000
+Cat|Cat Aquaproof Interior 25 Kg|Warna Biru, cat tembok galon besar hemat proyek|701000
+Keramik|Keramik Asia Tile 60x60|Terrazzo Glossy, granit lantai mewah ukuran besar, 1 dus|200000
+Sanitasi|Wastafel Penguin Lux|Keramik, model gantung dinding lengkap bracket|665000
+Elektronik|Kabel NYM Makita Pro|3x2.5mm, tembaga murni isi 3 panjang 50 meter|692000
+Semen|Semen Tonasa PCC|3 Kg, kemasan praktis untuk perbaikan ringan|22000
+Cat|Cat Dulux Anti Bocor 4 Kg|Warna Abu Muda, pelapis kedap air elastis anti rembes|203000
+Keramik|Keramik Arwana 50x50|Minimalis Matte, lantai rumah modern presisi, 1 dus|91000
+Sanitasi|Pipa PVC Royal Pro|4 Inch, panjang 4 meter tipe AW tebal tahan|230000
+Elektronik|Saklar Makita Pro|Inbow, saklar tanam ganda bahan tahan panas|34000
+Semen|Semen Dynamix Acian|40 Kg, hasil halus tahan retak rambut dinding|114000
+Cat|Cat Vinilex Dasar 5 Kg|Warna Hijau, cat alkali sealer sebelum cat utama|164000
+Keramik|Keramik Milan 20x20|Polos Kasar, anti slip untuk lantai kamar mandi, 1 dus|52000
+Sanitasi|Kran Air Rucika Lux|Kuningan, finishing chrome 1/2 inch anti karat|40000
+Elektronik|Pompa Air Shimizu Eco|125 Watt, pompa sumur dangkal otomatis daya kuat|737000
+Semen|Semen Putih Plester|40 Kg, daya rekat tinggi untuk pasangan bata|88000
+Cat|Cat No Drop Eksterior 2.5 Kg|Warna Biru, tahan cuaca panas hujan dan anti jamur|155000
+Keramik|Keramik Platinum 50x50|Terrazzo Matte, lantai rumah modern presisi, 1 dus|138000
+Sanitasi|Kloset Duduk Royal V2|Keramik, putih dual flush hemat air standar SNI|2285000
+Elektronik|Lampu LED Hannochs Plus|18 Watt, cahaya putih terang untuk ruang luas|60000
+Semen|Semen Padang PCC|3 Kg, kemasan praktis untuk perbaikan ringan|27000
+Cat|Cat Avian Kayu Besi 1 Kg|Warna Hijau, hasil kilap anti karat dan tahan gores|84000
+Keramik|Keramik Uno 60x60|Terrazzo Glossy, granit lantai mewah ukuran besar, 1 dus|254000
+Sanitasi|Shower Set Penguin Eco|Stainless, selang 1.5m tekanan air stabil halus|195000
+Elektronik|MCB Listrik Eterna HD|10A, pengaman korsleting arus 1 fasa 2200VA|63000
+Semen|Semen Putih PCC|1 Kg, kemasan eceran untuk tambalan kecil|9000
+Cat|Cat Jotun Eksterior 20 Kg|Warna Gading, pelindung dinding luar tahan lama|1117000
+Keramik|Keramik Mulia 50x50|Batu Alam Matte, lantai rumah modern presisi, 1 dus|93000
+Sanitasi|Kloset Jongkok San-Ei Std|Keramik, putih porselen kuat dan mudah dibersih|495000
+Elektronik|Lampu LED Philips Eco|12 Watt, cahaya putih terang hemat listrik 85%|28000
+Semen|Semen Putih PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|29000
+Cat|Cat Nippon Kayu Besi 1 Kg|Warna Krem, hasil kilap anti karat dan tahan gores|111000
+Keramik|Keramik Habitat 40x40|Kayu Glossy, lantai ruang tamu mengkilap, 1 dus|101000
+Sanitasi|Kloset Jongkok Royal Pro|Keramik, putih porselen kuat dan mudah dibersih|495000
+Elektronik|MCB Listrik Hannochs Plus|10A, pengaman korsleting arus 1 fasa 2200VA|60000
+Semen|Semen Dynamix PCC|3 Kg, kemasan praktis untuk perbaikan ringan|25000
+Cat|Cat Dulux Interior 25 Kg|Warna Putih, cat tembok galon besar hemat proyek|771000
+Keramik|Keramik Platinum 30x30|Marmer Matte, lantai teras dan ruang serbaguna, 1 dus|77000
+Sanitasi|Pipa PVC Wasser Eco|4 Inch, panjang 4 meter tipe AW tebal tahan|220000
+Elektronik|Exhaust Fan Sekai SNI|10 Inch, sirkulasi udara ruangan tidak berisik|268000
+Semen|Semen Conch Plester|40 Kg, daya rekat tinggi untuk pasangan bata|71000
+Cat|Cat Mowilex Eksterior 2.5 Kg|Warna Putih, tahan cuaca panas hujan dan anti jamur|251000
+Keramik|Keramik Platinum 25x40|Kayu Glossy, keramik dinding dapur dan kamar mandi, 1 dus|80000
+Sanitasi|Kloset Duduk Toto Pro|Keramik, putih dual flush hemat air standar SNI|2240000
+Elektronik|Lampu LED Philips Eco|18 Watt, cahaya putih terang untuk ruang luas|65000
+Semen|Semen Putih PCC|1 Kg, kemasan eceran untuk tambalan kecil|6000
+Cat|Cat Vinilex Anti Bocor 4 Kg|Warna Biru, pelapis kedap air elastis anti rembes|189000
+Keramik|Keramik Platinum 60x60|Kayu Glossy, granit lantai mewah ukuran besar, 1 dus|191000
+Sanitasi|Kloset Jongkok INA Eco|Keramik, putih porselen kuat dan mudah dibersih|505000
+Elektronik|Lampu LED Philips Plus|12 Watt, cahaya putih terang hemat listrik 85%|28000
+Semen|Semen Putih Perekat|25 Kg, khusus pasang keramik dan granit lantai|106000
+Cat|Cat Jotun Eksterior 2.5 Kg|Warna Abu Muda, tahan cuaca panas hujan dan anti jamur|185000
+Keramik|Keramik Milan 50x50|Minimalis Matte, lantai rumah modern presisi, 1 dus|86000
+Sanitasi|Wastafel Paloma Eco|Keramik, model gantung dinding lengkap bracket|530000
+Elektronik|Lampu LED Panasonic Plus|12 Watt, cahaya putih terang hemat listrik 85%|58000
+Semen|Semen Conch PCC|1 Kg, kemasan eceran untuk tambalan kecil|10000
+Cat|Cat No Drop Anti Bocor 4 Kg|Warna Coklat, pelapis kedap air elastis anti rembes|242000
+Keramik|Keramik Habitat 60x60|Polos Glossy, granit lantai mewah ukuran besar, 1 dus|140000
+Sanitasi|Shower Set Rucika Pro|Stainless, selang 1.5m tekanan air stabil halus|300000
+Elektronik|Saklar Eterna Eco|Inbow, saklar tanam ganda bahan tahan panas|47000
+Semen|Semen Dynamix OPC|50 Kg, mutu tinggi untuk konstruksi berat|68000
+Cat|Cat Avian Interior 25 Kg|Warna Putih, cat tembok galon besar hemat proyek|605000
+Keramik|Keramik Arwana 50x50|Polos Matte, lantai rumah modern presisi, 1 dus|86000
+Sanitasi|Tangki Air INA Pro|500 Liter, polietilen anti lumut dan anti UV|1090000
+Elektronik|Exhaust Fan Schneider Plus|10 Inch, sirkulasi udara ruangan tidak berisik|421000
+Semen|Mortar Utama OPC|50 Kg, mutu tinggi untuk konstruksi berat|66000
+Cat|Cat Vinilex Interior 5 Kg|Warna Coklat, cat tembok dalam daya tutup tinggi|110000
+Keramik|Keramik Roman 30x30|Kayu Matte, lantai teras dan ruang serbaguna, 1 dus|77000
+Sanitasi|Kran Air San-Ei Eco|Kuningan, finishing chrome 1/2 inch anti karat|150000
+Elektronik|MCB Listrik Sekai Pro|10A, pengaman korsleting arus 1 fasa 2200VA|73000
+Semen|Semen Putih PCC|40 Kg, kuat untuk cor beton dan struktur umum|63000
+Cat|Cat No Drop Interior 1 Kg|Warna Abu Muda, cat tembok dalam cepat kering|56000
+Keramik|Keramik Platinum 20x20|Marmer Kasar, anti slip untuk lantai kamar mandi, 1 dus|58000
+Sanitasi|Shower Set INA Std|Stainless, selang 1.5m tekanan air stabil halus|345000
+Elektronik|Exhaust Fan Makita Eco|10 Inch, sirkulasi udara ruangan tidak berisik|383000
+Semen|Semen Bosowa Perekat|25 Kg, khusus pasang keramik dan granit lantai|131000
+Cat|Cat Propan Anti Bocor 4 Kg|Warna Gading, pelapis kedap air elastis anti rembes|193000
+Keramik|Keramik Milan 20x20|Polos Kasar, anti slip untuk lantai kamar mandi, 1 dus|50000
+Sanitasi|Kloset Duduk Wasser Pro|Keramik, putih dual flush hemat air standar SNI|1275000
+Elektronik|Pompa Air Makita Pro|125 Watt, pompa sumur dangkal otomatis daya kuat|550000
+Semen|Semen Conch Plester|40 Kg, daya rekat tinggi untuk pasangan bata|94000
+Cat|Cat Dulux Eksterior 20 Kg|Warna Biru, pelindung dinding luar tahan lama|1342000
+Keramik|Keramik Roman 30x30|Terrazzo Matte, lantai teras dan ruang serbaguna, 1 dus|55000
+Sanitasi|Floor Drain INA V2|Stainless, saringan pembuangan anti kecoa bau|62000
+Elektronik|Stop Kontak Panasonic Pro|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|80000
+Semen|Semen Gresik Acian|40 Kg, hasil halus tahan retak rambut dinding|79000
+Cat|Cat No Drop Anti Bocor 4 Kg|Warna Abu Muda, pelapis kedap air elastis anti rembes|217000
+Keramik|Keramik Asia Tile 60x60|Polos Glossy, granit lantai mewah ukuran besar, 1 dus|249000
+Sanitasi|Shower Set Onda Std|Stainless, selang 1.5m tekanan air stabil halus|420000
+Elektronik|Exhaust Fan Panasonic Pro|10 Inch, sirkulasi udara ruangan tidak berisik|354000
+Semen|Semen Tiga Roda PCC|3 Kg, kemasan praktis untuk perbaikan ringan|22000
+Cat|Cat Propan Anti Bocor 4 Kg|Warna Biru, pelapis kedap air elastis anti rembes|237000
+Keramik|Keramik Habitat 60x60|Minimalis Glossy, granit lantai mewah ukuran besar, 1 dus|142000
+Sanitasi|Kloset Jongkok Rucika Std|Keramik, putih porselen kuat dan mudah dibersih|490000
+Elektronik|Stop Kontak Hannochs SNI|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|106000
+Semen|Semen Padang PCC|40 Kg, kuat untuk cor beton dan struktur umum|67000
+Cat|Cat Catylac Kayu Besi 1 Kg|Warna Hitam, hasil kilap anti karat dan tahan gores|104000
+Keramik|Keramik Platinum 20x20|Terrazzo Kasar, anti slip untuk lantai kamar mandi, 1 dus|75000
+Sanitasi|Floor Drain San-Ei Std|Stainless, saringan pembuangan anti kecoa bau|112000
+Elektronik|Kabel NYM Philips Plus|3x2.5mm, tembaga murni isi 3 panjang 50 meter|640000
+Semen|Semen Gresik PCC|3 Kg, kemasan praktis untuk perbaikan ringan|20000
+Cat|Cat Aquaproof Kayu Besi 1 Kg|Warna Hitam, hasil kilap anti karat dan tahan gores|96000
+Keramik|Keramik Arwana 30x30|Terrazzo Matte, lantai teras dan ruang serbaguna, 1 dus|58000
+Sanitasi|Pipa PVC Wasser Lux|4 Inch, panjang 4 meter tipe AW tebal tahan|120000
+Elektronik|Stop Kontak Schneider Pro|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|93000
+Semen|Semen Padang OPC|50 Kg, mutu tinggi untuk konstruksi berat|84000
+Cat|Cat Mowilex Interior 1 Kg|Warna Hijau, cat tembok dalam cepat kering|47000
+Keramik|Keramik Mulia 20x20|Terrazzo Kasar, anti slip untuk lantai kamar mandi, 1 dus|56000
+Sanitasi|Pipa PVC Wavin Std|4 Inch, panjang 4 meter tipe AW tebal tahan|235000
+Elektronik|Saklar Panasonic Eco|Inbow, saklar tanam ganda bahan tahan panas|24000
+Semen|Semen Gresik Acian|40 Kg, hasil halus tahan retak rambut dinding|83000
+Cat|Cat No Drop Interior 1 Kg|Warna Abu Muda, cat tembok dalam cepat kering|39000
+Keramik|Keramik Roman 20x20|Batu Alam Kasar, anti slip untuk lantai kamar mandi, 1 dus|71000
+Sanitasi|Pipa PVC Onda Pro|4 Inch, panjang 4 meter tipe AW tebal tahan|130000
+Elektronik|Saklar Sekai Eco|Inbow, saklar tanam ganda bahan tahan panas|24000
+Semen|Semen Conch PCC|3 Kg, kemasan praktis untuk perbaikan ringan|19000
+Cat|Cat Nippon Eksterior 20 Kg|Warna Gading, pelindung dinding luar tahan lama|1277000
+Keramik|Keramik Platinum 60x60|Minimalis Glossy, granit lantai mewah ukuran besar, 1 dus|143000
+Sanitasi|Kran Air INA Lux|Kuningan, finishing chrome 1/2 inch anti karat|70000
+Elektronik|MCB Listrik Shimizu HD|10A, pengaman korsleting arus 1 fasa 2200VA|88000
+Semen|Semen Garuda PCC|40 Kg, kuat untuk cor beton dan struktur umum|53000
+Cat|Cat Catylac Interior 25 Kg|Warna Biru, cat tembok galon besar hemat proyek|431000
+Keramik|Keramik Milan 30x30|Kayu Matte, lantai teras dan ruang serbaguna, 1 dus|57000
+Sanitasi|Shower Set San-Ei Std|Stainless, selang 1.5m tekanan air stabil halus|395000
+Elektronik|Kabel NYM Shimizu Pro|2x1.5mm, tembaga murni panjang 50 meter per roll|398000
+Semen|Semen Tonasa Plester|40 Kg, daya rekat tinggi untuk pasangan bata|82000
+Cat|Cat Nippon Interior 25 Kg|Warna Krem, cat tembok galon besar hemat proyek|463000
+Keramik|Keramik Mulia 40x40|Marmer Glossy, lantai ruang tamu mengkilap, 1 dus|96000
+Sanitasi|Kloset Duduk Paloma Lux|Keramik, putih dual flush hemat air standar SNI|2205000
+Elektronik|Pompa Air Sekai SNI|125 Watt, pompa sumur dangkal otomatis daya kuat|813000
+Semen|Semen Conch PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|24000
+Cat|Cat Catylac Interior 5 Kg|Warna Hitam, cat tembok dalam daya tutup tinggi|209000
+Keramik|Keramik Habitat 25x40|Marmer Glossy, keramik dinding dapur dan kamar mandi, 1 dus|68000
+Sanitasi|Kloset Duduk Royal Lux|Keramik, putih dual flush hemat air standar SNI|2145000
+Elektronik|Kabel NYM Schneider Plus|2x1.5mm, tembaga murni panjang 50 meter per roll|340000
+Semen|Semen Tiga Roda Acian|40 Kg, hasil halus tahan retak rambut dinding|90000
+Cat|Cat Vinilex Interior 5 Kg|Warna Hijau, cat tembok dalam daya tutup tinggi|140000
+Keramik|Keramik Ikad 30x30|Terrazzo Matte, lantai teras dan ruang serbaguna, 1 dus|70000
+Sanitasi|Tangki Air San-Ei Pro|500 Liter, polietilen anti lumut dan anti UV|1255000
+Elektronik|Exhaust Fan Schneider Plus|10 Inch, sirkulasi udara ruangan tidak berisik|419000
+Semen|Mortar Utama Acian|40 Kg, hasil halus tahan retak rambut dinding|85000
+Cat|Cat Aquaproof Dasar 5 Kg|Warna Hitam, cat alkali sealer sebelum cat utama|136000
+Keramik|Keramik Arwana 25x40|Polos Glossy, keramik dinding dapur dan kamar mandi, 1 dus|62000
+Sanitasi|Wastafel Toto V2|Keramik, model gantung dinding lengkap bracket|600000
+Elektronik|Kabel NYM Hannochs Pro|2x1.5mm, tembaga murni panjang 50 meter per roll|374000
+Semen|Semen Bosowa PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|37000
+Cat|Cat Vinilex Dasar 5 Kg|Warna Coklat, cat alkali sealer sebelum cat utama|154000
+Keramik|Keramik KIA 60x60|Polos Glossy, granit lantai mewah ukuran besar, 1 dus|249000
+Sanitasi|Wastafel Onda Pro|Keramik, model gantung dinding lengkap bracket|945000
+Elektronik|Kabel NYM Eterna Eco|3x2.5mm, tembaga murni isi 3 panjang 50 meter|682000
+Semen|Semen Conch PCC|3 Kg, kemasan praktis untuk perbaikan ringan|16000
+Cat|Cat Mowilex Eksterior 20 Kg|Warna Krem, pelindung dinding luar tahan lama|1322000
+Keramik|Keramik Roman 60x60|Minimalis Glossy, granit lantai mewah ukuran besar, 1 dus|237000
+Sanitasi|Tangki Air Penguin Lux|500 Liter, polietilen anti lumut dan anti UV|1310000
+Elektronik|Pompa Air Panasonic Plus|125 Watt, pompa sumur dangkal otomatis daya kuat|523000
+Semen|Semen Tonasa PCC|40 Kg, kuat untuk cor beton dan struktur umum|58000
+Cat|Cat Dulux Eksterior 2.5 Kg|Warna Putih, tahan cuaca panas hujan dan anti jamur|162000
+Keramik|Keramik Uno 40x40|Minimalis Glossy, lantai ruang tamu mengkilap, 1 dus|90000
+Sanitasi|Kloset Duduk Paloma Pro|Keramik, putih dual flush hemat air standar SNI|3170000
+Elektronik|Lampu LED Eterna Eco|18 Watt, cahaya putih terang untuk ruang luas|85000
+Semen|Semen Bosowa PCC|1 Kg, kemasan eceran untuk tambalan kecil|5000
+Cat|Cat Catylac Eksterior 2.5 Kg|Warna Hijau, tahan cuaca panas hujan dan anti jamur|173000
+Keramik|Keramik Platinum 50x50|Terrazzo Matte, lantai rumah modern presisi, 1 dus|114000
+Sanitasi|Pipa PVC Royal Std|4 Inch, panjang 4 meter tipe AW tebal tahan|145000
+Elektronik|Kabel NYM Eterna Eco|2x1.5mm, tembaga murni panjang 50 meter per roll|288000
+Semen|Semen Gresik Perekat|25 Kg, khusus pasang keramik dan granit lantai|113000
+Cat|Cat Jotun Anti Bocor 4 Kg|Warna Gading, pelapis kedap air elastis anti rembes|244000
+Keramik|Keramik Ikad 40x40|Marmer Glossy, lantai ruang tamu mengkilap, 1 dus|103000
+Sanitasi|Kloset Jongkok Wavin Lux|Keramik, putih porselen kuat dan mudah dibersih|575000
+Elektronik|Kabel NYM Philips SNI|3x2.5mm, tembaga murni isi 3 panjang 50 meter|629000
+Semen|Semen Tonasa PCC|40 Kg, kuat untuk cor beton dan struktur umum|63000
+Cat|Cat No Drop Interior 1 Kg|Warna Abu Muda, cat tembok dalam cepat kering|41000
+Keramik|Keramik Arwana 50x50|Minimalis Matte, lantai rumah modern presisi, 1 dus|80000
+Sanitasi|Shower Set Rucika Lux|Stainless, selang 1.5m tekanan air stabil halus|120000
+Elektronik|MCB Listrik Sekai Pro|10A, pengaman korsleting arus 1 fasa 2200VA|52000
+Semen|Semen Putih OPC|50 Kg, mutu tinggi untuk konstruksi berat|76000
+Cat|Cat Propan Eksterior 20 Kg|Warna Coklat, pelindung dinding luar tahan lama|1135000
+Keramik|Keramik Milan 50x50|Terrazzo Matte, lantai rumah modern presisi, 1 dus|122000
+Sanitasi|Kran Air Wavin Lux|Kuningan, finishing chrome 1/2 inch anti karat|160000
+Elektronik|Stop Kontak Bosch Pro|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|45000
+Semen|Semen Gresik Plester|40 Kg, daya rekat tinggi untuk pasangan bata|96000
+Cat|Cat Catylac Dasar 5 Kg|Warna Coklat, cat alkali sealer sebelum cat utama|167000
+Keramik|Keramik Mulia 20x20|Batu Alam Kasar, anti slip untuk lantai kamar mandi, 1 dus|52000
+Sanitasi|Kran Air Royal Pro|Kuningan, finishing chrome 1/2 inch anti karat|110000
+Elektronik|Saklar Broco HD|Inbow, saklar tanam ganda bahan tahan panas|26000
+Semen|Semen Padang PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|23000
+Cat|Cat Mowilex Interior 25 Kg|Warna Krem, cat tembok galon besar hemat proyek|506000
+Keramik|Keramik Mulia 20x20|Minimalis Kasar, anti slip untuk lantai kamar mandi, 1 dus|67000
+Sanitasi|Kloset Duduk Wavin Lux|Keramik, putih dual flush hemat air standar SNI|1700000
+Elektronik|Saklar Broco Eco|Inbow, saklar tanam ganda bahan tahan panas|34000
+Semen|Semen Dynamix PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|37000
+Cat|Cat Avian Dasar 5 Kg|Warna Hijau, cat alkali sealer sebelum cat utama|189000
+Keramik|Keramik Asia Tile 50x50|Kayu Matte, lantai rumah modern presisi, 1 dus|91000
+Sanitasi|Pipa PVC Penguin Pro|4 Inch, panjang 4 meter tipe AW tebal tahan|150000
+Elektronik|MCB Listrik Makita Plus|10A, pengaman korsleting arus 1 fasa 2200VA|65000
+Semen|Semen Tiga Roda PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|29000
+Cat|Cat Vinilex Interior 25 Kg|Warna Gading, cat tembok galon besar hemat proyek|647000
+Keramik|Keramik KIA 40x40|Kayu Glossy, lantai ruang tamu mengkilap, 1 dus|76000
+Sanitasi|Kloset Jongkok Paloma V2|Keramik, putih porselen kuat dan mudah dibersih|385000
+Elektronik|Kabel NYM Eterna Plus|3x2.5mm, tembaga murni isi 3 panjang 50 meter|726000
+Semen|Semen Tonasa PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|25000
+Cat|Cat Aquaproof Eksterior 2.5 Kg|Warna Biru, tahan cuaca panas hujan dan anti jamur|176000
+Keramik|Keramik Milan 40x40|Minimalis Glossy, lantai ruang tamu mengkilap, 1 dus|64000
+Sanitasi|Floor Drain Wasser Pro|Stainless, saringan pembuangan anti kecoa bau|107000
+Elektronik|Stop Kontak Philips Plus|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|41000
+Semen|Semen Conch Perekat|25 Kg, khusus pasang keramik dan granit lantai|102000
+Cat|Cat No Drop Interior 25 Kg|Warna Gading, cat tembok galon besar hemat proyek|481000
+Keramik|Keramik Ikad 30x30|Minimalis Matte, lantai teras dan ruang serbaguna, 1 dus|58000
+Sanitasi|Kloset Duduk Royal Eco|Keramik, putih dual flush hemat air standar SNI|1555000
+Elektronik|Saklar Hannochs Eco|Inbow, saklar tanam ganda bahan tahan panas|36000
+Semen|Semen Dynamix OPC|50 Kg, mutu tinggi untuk konstruksi berat|80000
+Cat|Cat Jotun Anti Bocor 4 Kg|Warna Putih, pelapis kedap air elastis anti rembes|183000
+Keramik|Keramik Arwana 50x50|Terrazzo Matte, lantai rumah modern presisi, 1 dus|109000
+Sanitasi|Pipa PVC Toto V2|4 Inch, panjang 4 meter tipe AW tebal tahan|235000
+Elektronik|Lampu LED Makita Eco|18 Watt, cahaya putih terang untuk ruang luas|51000
+Semen|Semen Padang OPC|50 Kg, mutu tinggi untuk konstruksi berat|77000
+Cat|Cat Propan Interior 1 Kg|Warna Hitam, cat tembok dalam cepat kering|35000
+Keramik|Keramik Habitat 25x40|Terrazzo Glossy, keramik dinding dapur dan kamar mandi, 1 dus|81000
+Sanitasi|Shower Set INA Lux|Stainless, selang 1.5m tekanan air stabil halus|430000
+Elektronik|Kabel NYM Panasonic SNI|2x1.5mm, tembaga murni panjang 50 meter per roll|412000
+Semen|Semen Gresik PCC|3 Kg, kemasan praktis untuk perbaikan ringan|16000
+Cat|Cat Catylac Eksterior 2.5 Kg|Warna Hijau, tahan cuaca panas hujan dan anti jamur|204000
+Keramik|Keramik Platinum 40x40|Batu Alam Glossy, lantai ruang tamu mengkilap, 1 dus|76000
+Sanitasi|Wastafel Toto Pro|Keramik, model gantung dinding lengkap bracket|670000
+Elektronik|Stop Kontak Broco HD|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|43000
+Semen|Semen Dynamix Acian|40 Kg, hasil halus tahan retak rambut dinding|85000
+Cat|Cat Mowilex Interior 1 Kg|Warna Hitam, cat tembok dalam cepat kering|61000
+Keramik|Keramik Ikad 20x20|Terrazzo Kasar, anti slip untuk lantai kamar mandi, 1 dus|71000
+Sanitasi|Wastafel Penguin Lux|Keramik, model gantung dinding lengkap bracket|1145000
+Elektronik|Lampu LED Broco Eco|18 Watt, cahaya putih terang untuk ruang luas|85000
+Semen|Semen Tiga Roda PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|24000
+Cat|Cat Nippon Kayu Besi 1 Kg|Warna Gading, hasil kilap anti karat dan tahan gores|108000
+Keramik|Keramik Habitat 20x20|Kayu Kasar, anti slip untuk lantai kamar mandi, 1 dus|78000
+Sanitasi|Pipa PVC INA Pro|4 Inch, panjang 4 meter tipe AW tebal tahan|110000
+Elektronik|Stop Kontak Broco SNI|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|81000
+Semen|Semen Padang PCC|3 Kg, kemasan praktis untuk perbaikan ringan|17000
+Cat|Cat No Drop Anti Bocor 4 Kg|Warna Gading, pelapis kedap air elastis anti rembes|254000
+Keramik|Keramik Habitat 60x60|Batu Alam Glossy, granit lantai mewah ukuran besar, 1 dus|176000
+Sanitasi|Tangki Air Royal Pro|500 Liter, polietilen anti lumut dan anti UV|1090000
+Elektronik|Kabel NYM Eterna HD|3x2.5mm, tembaga murni isi 3 panjang 50 meter|597000
+Semen|Semen Garuda PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|24000
+Cat|Cat Vinilex Interior 5 Kg|Warna Coklat, cat tembok dalam daya tutup tinggi|162000
+Keramik|Keramik Arwana 25x40|Terrazzo Glossy, keramik dinding dapur dan kamar mandi, 1 dus|84000
+Sanitasi|Kloset Duduk Penguin Lux|Keramik, putih dual flush hemat air standar SNI|2290000
+Elektronik|MCB Listrik Schneider HD|10A, pengaman korsleting arus 1 fasa 2200VA|71000
+Semen|Semen Conch Perekat|25 Kg, khusus pasang keramik dan granit lantai|129000
+Cat|Cat No Drop Interior 25 Kg|Warna Coklat, cat tembok galon besar hemat proyek|510000
+Keramik|Keramik Habitat 30x30|Batu Alam Matte, lantai teras dan ruang serbaguna, 1 dus|52000
+Sanitasi|Kran Air Toto Std|Kuningan, finishing chrome 1/2 inch anti karat|50000
+Elektronik|Stop Kontak Schneider SNI|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|81000
+Semen|Semen Conch Perekat|25 Kg, khusus pasang keramik dan granit lantai|112000
+Cat|Cat Nippon Interior 25 Kg|Warna Hijau, cat tembok galon besar hemat proyek|747000
+Keramik|Keramik Mulia 60x60|Kayu Glossy, granit lantai mewah ukuran besar, 1 dus|161000
+Sanitasi|Kloset Duduk INA Std|Keramik, putih dual flush hemat air standar SNI|2635000
+Elektronik|Exhaust Fan Shimizu SNI|10 Inch, sirkulasi udara ruangan tidak berisik|386000
+Semen|Semen Conch Plester|40 Kg, daya rekat tinggi untuk pasangan bata|85000
+Cat|Cat Nippon Eksterior 20 Kg|Warna Biru, pelindung dinding luar tahan lama|1066000
+Keramik|Keramik Milan 60x60|Marmer Glossy, granit lantai mewah ukuran besar, 1 dus|242000
+Sanitasi|Wastafel Wasser Pro|Keramik, model gantung dinding lengkap bracket|935000
+Elektronik|Stop Kontak Hannochs Eco|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|111000
+Semen|Semen Tonasa PCC|40 Kg, kuat untuk cor beton dan struktur umum|54000
+Cat|Cat Dulux Anti Bocor 4 Kg|Warna Gading, pelapis kedap air elastis anti rembes|225000
+Keramik|Keramik Mulia 20x20|Minimalis Kasar, anti slip untuk lantai kamar mandi, 1 dus|65000
+Sanitasi|Kran Air Toto Pro|Kuningan, finishing chrome 1/2 inch anti karat|160000
+Elektronik|Kabel NYM Broco Eco|3x2.5mm, tembaga murni isi 3 panjang 50 meter|523000
+Semen|Semen Bosowa PCC|1 Kg, kemasan eceran untuk tambalan kecil|12000
+Cat|Cat No Drop Eksterior 2.5 Kg|Warna Hijau, tahan cuaca panas hujan dan anti jamur|180000
+Keramik|Keramik KIA 30x30|Kayu Matte, lantai teras dan ruang serbaguna, 1 dus|68000
+Sanitasi|Floor Drain Paloma Eco|Stainless, saringan pembuangan anti kecoa bau|67000
+Elektronik|Kabel NYM Shimizu HD|3x2.5mm, tembaga murni isi 3 panjang 50 meter|652000
+Semen|Semen Conch OPC|50 Kg, mutu tinggi untuk konstruksi berat|80000
+Cat|Cat Catylac Eksterior 20 Kg|Warna Biru, pelindung dinding luar tahan lama|1415000
+Keramik|Keramik Roman 50x50|Kayu Matte, lantai rumah modern presisi, 1 dus|98000
+Sanitasi|Pipa PVC Paloma Pro|4 Inch, panjang 4 meter tipe AW tebal tahan|215000
+Elektronik|Saklar Makita Eco|Inbow, saklar tanam ganda bahan tahan panas|39000
+Semen|Semen Gresik PCC|40 Kg, kuat untuk cor beton dan struktur umum|52000
+Cat|Cat Jotun Eksterior 2.5 Kg|Warna Biru, tahan cuaca panas hujan dan anti jamur|253000
+Keramik|Keramik Habitat 30x30|Batu Alam Matte, lantai teras dan ruang serbaguna, 1 dus|59000
+Sanitasi|Shower Set Wavin V2|Stainless, selang 1.5m tekanan air stabil halus|205000
+Elektronik|Exhaust Fan Bosch Eco|10 Inch, sirkulasi udara ruangan tidak berisik|261000
+Semen|Semen Conch Plester|40 Kg, daya rekat tinggi untuk pasangan bata|98000
+Cat|Cat Nippon Interior 25 Kg|Warna Gading, cat tembok galon besar hemat proyek|659000
+Keramik|Keramik Uno 20x20|Marmer Kasar, anti slip untuk lantai kamar mandi, 1 dus|66000
+Sanitasi|Shower Set Toto Eco|Stainless, selang 1.5m tekanan air stabil halus|170000
+Elektronik|Kabel NYM Panasonic Pro|2x1.5mm, tembaga murni panjang 50 meter per roll|304000
+Semen|Semen Conch Perekat|25 Kg, khusus pasang keramik dan granit lantai|100000
+Cat|Cat Propan Eksterior 2.5 Kg|Warna Gading, tahan cuaca panas hujan dan anti jamur|237000
+Keramik|Keramik Roman 40x40|Minimalis Glossy, lantai ruang tamu mengkilap, 1 dus|70000
+Sanitasi|Kloset Jongkok Wasser Lux|Keramik, putih porselen kuat dan mudah dibersih|515000
+Elektronik|Kabel NYM Makita HD|2x1.5mm, tembaga murni panjang 50 meter per roll|365000
+Semen|Semen Conch PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|33000
+Cat|Cat Jotun Eksterior 2.5 Kg|Warna Putih, tahan cuaca panas hujan dan anti jamur|160000
+Keramik|Keramik Uno 60x60|Batu Alam Glossy, granit lantai mewah ukuran besar, 1 dus|283000
+Sanitasi|Pipa PVC San-Ei V2|4 Inch, panjang 4 meter tipe AW tebal tahan|230000
+Elektronik|Lampu LED Makita SNI|12 Watt, cahaya putih terang hemat listrik 85%|29000
+Semen|Semen Conch Plester|40 Kg, daya rekat tinggi untuk pasangan bata|95000
+Cat|Cat Vinilex Interior 1 Kg|Warna Hijau, cat tembok dalam cepat kering|56000
+Keramik|Keramik Mulia 20x20|Batu Alam Kasar, anti slip untuk lantai kamar mandi, 1 dus|62000
+Sanitasi|Pipa PVC Rucika Std|4 Inch, panjang 4 meter tipe AW tebal tahan|125000
+Elektronik|Kabel NYM Shimizu Eco|2x1.5mm, tembaga murni panjang 50 meter per roll|312000
+Semen|Semen Dynamix PCC|40 Kg, kuat untuk cor beton dan struktur umum|65000
+Cat|Cat Nippon Interior 25 Kg|Warna Abu Muda, cat tembok galon besar hemat proyek|650000
+Keramik|Keramik Arwana 20x20|Minimalis Kasar, anti slip untuk lantai kamar mandi, 1 dus|53000
+Sanitasi|Kloset Jongkok Royal Pro|Keramik, putih porselen kuat dan mudah dibersih|555000
+Elektronik|MCB Listrik Broco SNI|10A, pengaman korsleting arus 1 fasa 2200VA|97000
+Semen|Semen Conch OPC|50 Kg, mutu tinggi untuk konstruksi berat|73000
+Cat|Cat Mowilex Interior 25 Kg|Warna Hijau, cat tembok galon besar hemat proyek|512000
+Keramik|Keramik Habitat 40x40|Terrazzo Glossy, lantai ruang tamu mengkilap, 1 dus|84000
+Sanitasi|Kloset Jongkok INA Eco|Keramik, putih porselen kuat dan mudah dibersih|370000
+Elektronik|Exhaust Fan Hannochs Eco|10 Inch, sirkulasi udara ruangan tidak berisik|464000
+Semen|Semen Dynamix PCC|1 Kg, kemasan eceran untuk tambalan kecil|11000
+Cat|Cat Jotun Dasar 5 Kg|Warna Hitam, cat alkali sealer sebelum cat utama|138000
+Keramik|Keramik Habitat 40x40|Batu Alam Glossy, lantai ruang tamu mengkilap, 1 dus|105000
+Sanitasi|Tangki Air Wasser V2|500 Liter, polietilen anti lumut dan anti UV|975000
+Elektronik|Kabel NYM Bosch Pro|3x2.5mm, tembaga murni isi 3 panjang 50 meter|494000
+Semen|Semen Tonasa Acian|40 Kg, hasil halus tahan retak rambut dinding|93000
+Cat|Cat Jotun Interior 5 Kg|Warna Gading, cat tembok dalam daya tutup tinggi|154000
+Keramik|Keramik Milan 25x40|Terrazzo Glossy, keramik dinding dapur dan kamar mandi, 1 dus|65000
+Sanitasi|Wastafel Penguin Std|Keramik, model gantung dinding lengkap bracket|905000
+Elektronik|Lampu LED Shimizu Plus|12 Watt, cahaya putih terang hemat listrik 85%|34000
+Semen|Mortar Utama Perekat|25 Kg, khusus pasang keramik dan granit lantai|100000
+Cat|Cat Vinilex Eksterior 2.5 Kg|Warna Coklat, tahan cuaca panas hujan dan anti jamur|161000
+Keramik|Keramik Asia Tile 40x40|Batu Alam Glossy, lantai ruang tamu mengkilap, 1 dus|77000
+Sanitasi|Wastafel Onda Lux|Keramik, model gantung dinding lengkap bracket|870000
+Elektronik|Lampu LED Makita HD|12 Watt, cahaya putih terang hemat listrik 85%|55000
+Semen|Mortar Utama PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|25000
+Cat|Cat No Drop Kayu Besi 1 Kg|Warna Gading, hasil kilap anti karat dan tahan gores|101000
+Keramik|Keramik KIA 50x50|Marmer Matte, lantai rumah modern presisi, 1 dus|141000
+Sanitasi|Kloset Duduk San-Ei Std|Keramik, putih dual flush hemat air standar SNI|1285000
+Elektronik|Kabel NYM Sekai SNI|2x1.5mm, tembaga murni panjang 50 meter per roll|292000
+Semen|Semen Tonasa PCC|1 Kg, kemasan eceran untuk tambalan kecil|5000
+Cat|Cat No Drop Interior 1 Kg|Warna Hijau, cat tembok dalam cepat kering|61000
+Keramik|Keramik Uno 40x40|Polos Glossy, lantai ruang tamu mengkilap, 1 dus|100000
+Sanitasi|Floor Drain Wavin Pro|Stainless, saringan pembuangan anti kecoa bau|122000
+Elektronik|Kabel NYM Shimizu Pro|2x1.5mm, tembaga murni panjang 50 meter per roll|385000
+Semen|Semen Tiga Roda PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|29000
+Cat|Cat Avian Eksterior 20 Kg|Warna Hijau, pelindung dinding luar tahan lama|1214000
+Keramik|Keramik Mulia 50x50|Batu Alam Matte, lantai rumah modern presisi, 1 dus|144000
+Sanitasi|Pipa PVC Toto Std|4 Inch, panjang 4 meter tipe AW tebal tahan|235000
+Elektronik|MCB Listrik Panasonic SNI|10A, pengaman korsleting arus 1 fasa 2200VA|97000
+Semen|Semen Conch OPC|50 Kg, mutu tinggi untuk konstruksi berat|85000
+Cat|Cat Nippon Eksterior 2.5 Kg|Warna Coklat, tahan cuaca panas hujan dan anti jamur|190000
+Keramik|Keramik Habitat 50x50|Terrazzo Matte, lantai rumah modern presisi, 1 dus|104000
+Sanitasi|Kloset Duduk INA Lux|Keramik, putih dual flush hemat air standar SNI|1965000
+Elektronik|Lampu LED Sekai Pro|12 Watt, cahaya putih terang hemat listrik 85%|41000
+Semen|Semen Bosowa Plester|40 Kg, daya rekat tinggi untuk pasangan bata|92000
+Cat|Cat No Drop Interior 5 Kg|Warna Hijau, cat tembok dalam daya tutup tinggi|175000
+Keramik|Keramik Habitat 20x20|Marmer Kasar, anti slip untuk lantai kamar mandi, 1 dus|55000
+Sanitasi|Kloset Jongkok Penguin V2|Keramik, putih porselen kuat dan mudah dibersih|335000
+Elektronik|MCB Listrik Shimizu SNI|10A, pengaman korsleting arus 1 fasa 2200VA|53000
+Semen|Semen Gresik OPC|50 Kg, mutu tinggi untuk konstruksi berat|72000
+Cat|Cat Dulux Interior 25 Kg|Warna Biru, cat tembok galon besar hemat proyek|513000
+Keramik|Keramik Arwana 40x40|Terrazzo Glossy, lantai ruang tamu mengkilap, 1 dus|86000
+Sanitasi|Tangki Air San-Ei Pro|500 Liter, polietilen anti lumut dan anti UV|955000
+Elektronik|Kabel NYM Bosch Pro|3x2.5mm, tembaga murni isi 3 panjang 50 meter|697000
+Semen|Semen Bosowa PCC|40 Kg, kuat untuk cor beton dan struktur umum|64000
+Cat|Cat No Drop Dasar 5 Kg|Warna Gading, cat alkali sealer sebelum cat utama|197000
+Keramik|Keramik Ikad 60x60|Marmer Glossy, granit lantai mewah ukuran besar, 1 dus|256000
+Sanitasi|Shower Set Rucika Pro|Stainless, selang 1.5m tekanan air stabil halus|255000
+Elektronik|MCB Listrik Panasonic SNI|10A, pengaman korsleting arus 1 fasa 2200VA|95000
+Semen|Semen Gresik PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|36000
+Cat|Cat Dulux Interior 5 Kg|Warna Coklat, cat tembok dalam daya tutup tinggi|171000
+Keramik|Keramik Platinum 25x40|Kayu Glossy, keramik dinding dapur dan kamar mandi, 1 dus|65000
+Sanitasi|Tangki Air Wasser Std|500 Liter, polietilen anti lumut dan anti UV|945000
+Elektronik|Kabel NYM Bosch Plus|2x1.5mm, tembaga murni panjang 50 meter per roll|367000
+Semen|Semen Putih Perekat|25 Kg, khusus pasang keramik dan granit lantai|100000
+Cat|Cat Aquaproof Kayu Besi 1 Kg|Warna Hijau, hasil kilap anti karat dan tahan gores|68000
+Keramik|Keramik Ikad 50x50|Polos Matte, lantai rumah modern presisi, 1 dus|101000
+Sanitasi|Kloset Jongkok San-Ei Pro|Keramik, putih porselen kuat dan mudah dibersih|305000
+Elektronik|Lampu LED Panasonic Eco|18 Watt, cahaya putih terang untuk ruang luas|60000
+Semen|Semen Gresik Plester|40 Kg, daya rekat tinggi untuk pasangan bata|85000
+Cat|Cat Dulux Anti Bocor 4 Kg|Warna Biru, pelapis kedap air elastis anti rembes|188000
+Keramik|Keramik KIA 25x40|Polos Glossy, keramik dinding dapur dan kamar mandi, 1 dus|68000
+Sanitasi|Kloset Duduk Onda Eco|Keramik, putih dual flush hemat air standar SNI|1675000
+Elektronik|Exhaust Fan Hannochs HD|10 Inch, sirkulasi udara ruangan tidak berisik|459000
+Semen|Semen Conch PCC|1 Kg, kemasan eceran untuk tambalan kecil|9000
+Cat|Cat Avian Interior 5 Kg|Warna Krem, cat tembok dalam daya tutup tinggi|170000
+Keramik|Keramik Uno 50x50|Batu Alam Matte, lantai rumah modern presisi, 1 dus|90000
+Sanitasi|Kloset Jongkok Onda V2|Keramik, putih porselen kuat dan mudah dibersih|495000
+Elektronik|Kabel NYM Philips HD|2x1.5mm, tembaga murni panjang 50 meter per roll|267000
+Semen|Semen Gresik Plester|40 Kg, daya rekat tinggi untuk pasangan bata|93000
+Cat|Cat No Drop Anti Bocor 4 Kg|Warna Hijau, pelapis kedap air elastis anti rembes|180000
+Keramik|Keramik Arwana 30x30|Polos Matte, lantai teras dan ruang serbaguna, 1 dus|88000
+Sanitasi|Kloset Jongkok Paloma Std|Keramik, putih porselen kuat dan mudah dibersih|405000
+Elektronik|Kabel NYM Bosch Plus|2x1.5mm, tembaga murni panjang 50 meter per roll|419000
+Semen|Semen Putih Perekat|25 Kg, khusus pasang keramik dan granit lantai|102000
+Cat|Cat Avian Anti Bocor 4 Kg|Warna Krem, pelapis kedap air elastis anti rembes|194000
+Keramik|Keramik KIA 30x30|Batu Alam Matte, lantai teras dan ruang serbaguna, 1 dus|74000
+Sanitasi|Kloset Duduk Royal Eco|Keramik, putih dual flush hemat air standar SNI|1435000
+Elektronik|MCB Listrik Broco HD|10A, pengaman korsleting arus 1 fasa 2200VA|68000
+Semen|Semen Dynamix PCC|1 Kg, kemasan eceran untuk tambalan kecil|10000
+Cat|Cat Mowilex Eksterior 2.5 Kg|Warna Gading, tahan cuaca panas hujan dan anti jamur|177000
+Keramik|Keramik Ikad 40x40|Minimalis Glossy, lantai ruang tamu mengkilap, 1 dus|85000
+Sanitasi|Kloset Jongkok Onda Eco|Keramik, putih porselen kuat dan mudah dibersih|305000
+Elektronik|MCB Listrik Philips Eco|10A, pengaman korsleting arus 1 fasa 2200VA|82000
+Semen|Semen Conch PCC|3 Kg, kemasan praktis untuk perbaikan ringan|18000
+Cat|Cat Catylac Interior 1 Kg|Warna Coklat, cat tembok dalam cepat kering|46000
+Keramik|Keramik Ikad 50x50|Batu Alam Matte, lantai rumah modern presisi, 1 dus|123000
+Sanitasi|Wastafel Toto Eco|Keramik, model gantung dinding lengkap bracket|780000
+Elektronik|Kabel NYM Broco Pro|3x2.5mm, tembaga murni isi 3 panjang 50 meter|494000
+Semen|Semen Tonasa PCC|3 Kg, kemasan praktis untuk perbaikan ringan|22000
+Cat|Cat Mowilex Eksterior 2.5 Kg|Warna Biru, tahan cuaca panas hujan dan anti jamur|261000
+Keramik|Keramik Asia Tile 25x40|Polos Glossy, keramik dinding dapur dan kamar mandi, 1 dus|87000
+Sanitasi|Tangki Air Royal Pro|500 Liter, polietilen anti lumut dan anti UV|1390000
+Elektronik|Pompa Air Bosch HD|125 Watt, pompa sumur dangkal otomatis daya kuat|527000
+Semen|Semen Tiga Roda PCC|3 Kg, kemasan praktis untuk perbaikan ringan|16000
+Cat|Cat Vinilex Anti Bocor 4 Kg|Warna Gading, pelapis kedap air elastis anti rembes|186000
+Keramik|Keramik Milan 40x40|Minimalis Glossy, lantai ruang tamu mengkilap, 1 dus|65000
+Sanitasi|Kloset Duduk Paloma Lux|Keramik, putih dual flush hemat air standar SNI|1295000
+Elektronik|Lampu LED Broco Eco|18 Watt, cahaya putih terang untuk ruang luas|84000
+Semen|Semen Gresik PCC|1 Kg, kemasan eceran untuk tambalan kecil|5000
+Cat|Cat No Drop Eksterior 2.5 Kg|Warna Hitam, tahan cuaca panas hujan dan anti jamur|173000
+Keramik|Keramik Uno 25x40|Polos Glossy, keramik dinding dapur dan kamar mandi, 1 dus|75000
+Sanitasi|Pipa PVC INA V2|4 Inch, panjang 4 meter tipe AW tebal tahan|115000
+Elektronik|Lampu LED Hannochs Plus|12 Watt, cahaya putih terang hemat listrik 85%|43000
+Semen|Semen Bosowa Perekat|25 Kg, khusus pasang keramik dan granit lantai|101000
+Cat|Cat Catylac Eksterior 20 Kg|Warna Krem, pelindung dinding luar tahan lama|1083000
+Keramik|Keramik KIA 20x20|Polos Kasar, anti slip untuk lantai kamar mandi, 1 dus|70000
+Sanitasi|Kran Air Toto Std|Kuningan, finishing chrome 1/2 inch anti karat|85000
+Elektronik|Kabel NYM Eterna HD|3x2.5mm, tembaga murni isi 3 panjang 50 meter|649000
+Semen|Semen Dynamix OPC|50 Kg, mutu tinggi untuk konstruksi berat|78000
+Cat|Cat Dulux Eksterior 2.5 Kg|Warna Hijau, tahan cuaca panas hujan dan anti jamur|212000
+Keramik|Keramik Milan 20x20|Marmer Kasar, anti slip untuk lantai kamar mandi, 1 dus|68000
+Sanitasi|Kran Air Rucika Lux|Kuningan, finishing chrome 1/2 inch anti karat|170000
+Elektronik|Lampu LED Philips HD|18 Watt, cahaya putih terang untuk ruang luas|75000
+Semen|Semen Tiga Roda PCC|40 Kg, kuat untuk cor beton dan struktur umum|62000
+Cat|Cat Catylac Interior 25 Kg|Warna Coklat, cat tembok galon besar hemat proyek|744000
+Keramik|Keramik Mulia 50x50|Minimalis Matte, lantai rumah modern presisi, 1 dus|121000
+Sanitasi|Tangki Air Rucika Std|500 Liter, polietilen anti lumut dan anti UV|875000
+Elektronik|Lampu LED Hannochs SNI|12 Watt, cahaya putih terang hemat listrik 85%|45000
+Semen|Semen Putih Perekat|25 Kg, khusus pasang keramik dan granit lantai|108000
+Cat|Cat Propan Anti Bocor 4 Kg|Warna Coklat, pelapis kedap air elastis anti rembes|241000
+Keramik|Keramik Ikad 60x60|Marmer Glossy, granit lantai mewah ukuran besar, 1 dus|249000
+Sanitasi|Pipa PVC Wavin Lux|4 Inch, panjang 4 meter tipe AW tebal tahan|225000
+Elektronik|Lampu LED Hannochs Eco|12 Watt, cahaya putih terang hemat listrik 85%|42000
+Semen|Semen Putih PCC|3 Kg, kemasan praktis untuk perbaikan ringan|22000
+Cat|Cat Jotun Eksterior 20 Kg|Warna Coklat, pelindung dinding luar tahan lama|1168000
+Keramik|Keramik Platinum 20x20|Terrazzo Kasar, anti slip untuk lantai kamar mandi, 1 dus|66000
+Sanitasi|Kloset Duduk Toto Pro|Keramik, putih dual flush hemat air standar SNI|2565000
+Elektronik|Kabel NYM Philips HD|2x1.5mm, tembaga murni panjang 50 meter per roll|412000
+Semen|Semen Putih PCC|3 Kg, kemasan praktis untuk perbaikan ringan|21000
+Cat|Cat Propan Eksterior 20 Kg|Warna Coklat, pelindung dinding luar tahan lama|942000
+Keramik|Keramik Ikad 30x30|Terrazzo Matte, lantai teras dan ruang serbaguna, 1 dus|53000
+Sanitasi|Kloset Duduk INA V2|Keramik, putih dual flush hemat air standar SNI|2995000
+Elektronik|Exhaust Fan Panasonic HD|10 Inch, sirkulasi udara ruangan tidak berisik|320000
+Semen|Semen Tiga Roda Plester|40 Kg, daya rekat tinggi untuk pasangan bata|74000
+Cat|Cat Nippon Interior 1 Kg|Warna Abu Muda, cat tembok dalam cepat kering|47000
+Keramik|Keramik Milan 25x40|Terrazzo Glossy, keramik dinding dapur dan kamar mandi, 1 dus|65000
+Sanitasi|Floor Drain Penguin V2|Stainless, saringan pembuangan anti kecoa bau|72000
+Elektronik|Stop Kontak Broco Pro|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|111000
+Semen|Semen Tonasa PCC|40 Kg, kuat untuk cor beton dan struktur umum|59000
+Cat|Cat Catylac Kayu Besi 1 Kg|Warna Abu Muda, hasil kilap anti karat dan tahan gores|81000
+Keramik|Keramik KIA 20x20|Minimalis Kasar, anti slip untuk lantai kamar mandi, 1 dus|63000
+Sanitasi|Shower Set Toto Pro|Stainless, selang 1.5m tekanan air stabil halus|445000
+Elektronik|Kabel NYM Shimizu HD|2x1.5mm, tembaga murni panjang 50 meter per roll|392000
+Semen|Semen Dynamix PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|34000
+Cat|Cat Nippon Interior 1 Kg|Warna Biru, cat tembok dalam cepat kering|64000
+Keramik|Keramik Platinum 25x40|Polos Glossy, keramik dinding dapur dan kamar mandi, 1 dus|92000
+Sanitasi|Floor Drain Paloma Lux|Stainless, saringan pembuangan anti kecoa bau|77000
+Elektronik|Kabel NYM Broco Eco|3x2.5mm, tembaga murni isi 3 panjang 50 meter|567000
+Semen|Semen Dynamix Acian|40 Kg, hasil halus tahan retak rambut dinding|100000
+Cat|Cat Dulux Interior 5 Kg|Warna Coklat, cat tembok dalam daya tutup tinggi|202000
+Keramik|Keramik Platinum 40x40|Minimalis Glossy, lantai ruang tamu mengkilap, 1 dus|60000
+Sanitasi|Tangki Air Royal Std|500 Liter, polietilen anti lumut dan anti UV|1205000
+Elektronik|Stop Kontak Schneider Pro|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|54000
+Semen|Mortar Utama PCC|40 Kg, kuat untuk cor beton dan struktur umum|64000
+Cat|Cat Propan Dasar 5 Kg|Warna Biru, cat alkali sealer sebelum cat utama|160000
+Keramik|Keramik Platinum 40x40|Terrazzo Glossy, lantai ruang tamu mengkilap, 1 dus|101000
+Sanitasi|Pipa PVC Onda Pro|4 Inch, panjang 4 meter tipe AW tebal tahan|145000
+Elektronik|Pompa Air Makita Eco|125 Watt, pompa sumur dangkal otomatis daya kuat|644000
+Semen|Semen Padang PCC|40 Kg, kuat untuk cor beton dan struktur umum|52000
+Cat|Cat Propan Kayu Besi 1 Kg|Warna Abu Muda, hasil kilap anti karat dan tahan gores|88000
+Keramik|Keramik Roman 60x60|Minimalis Glossy, granit lantai mewah ukuran besar, 1 dus|192000
+Sanitasi|Kran Air Wavin Pro|Kuningan, finishing chrome 1/2 inch anti karat|90000
+Elektronik|MCB Listrik Eterna Eco|10A, pengaman korsleting arus 1 fasa 2200VA|95000
+Semen|Mortar Utama PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|25000
+Cat|Cat Nippon Interior 1 Kg|Warna Krem, cat tembok dalam cepat kering|55000
+Keramik|Keramik Ikad 40x40|Terrazzo Glossy, lantai ruang tamu mengkilap, 1 dus|108000
+Sanitasi|Tangki Air Wasser Lux|500 Liter, polietilen anti lumut dan anti UV|1250000
+Elektronik|MCB Listrik Bosch Plus|10A, pengaman korsleting arus 1 fasa 2200VA|56000
+Semen|Semen Conch OPC|50 Kg, mutu tinggi untuk konstruksi berat|73000
+Cat|Cat Mowilex Eksterior 2.5 Kg|Warna Hitam, tahan cuaca panas hujan dan anti jamur|167000
+Keramik|Keramik Asia Tile 20x20|Kayu Kasar, anti slip untuk lantai kamar mandi, 1 dus|64000
+Sanitasi|Kloset Duduk Rucika Eco|Keramik, putih dual flush hemat air standar SNI|1590000
+Elektronik|Kabel NYM Hannochs SNI|2x1.5mm, tembaga murni panjang 50 meter per roll|373000
+Semen|Semen Conch PCC|3 Kg, kemasan praktis untuk perbaikan ringan|20000
+Cat|Cat Vinilex Interior 1 Kg|Warna Abu Muda, cat tembok dalam cepat kering|71000
+Keramik|Keramik Mulia 50x50|Marmer Matte, lantai rumah modern presisi, 1 dus|101000
+Sanitasi|Wastafel Onda Std|Keramik, model gantung dinding lengkap bracket|455000
+Elektronik|Lampu LED Eterna Pro|12 Watt, cahaya putih terang hemat listrik 85%|40000
+Semen|Semen Padang PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|32000
+Cat|Cat Propan Dasar 5 Kg|Warna Hijau, cat alkali sealer sebelum cat utama|154000
+Keramik|Keramik Roman 50x50|Terrazzo Matte, lantai rumah modern presisi, 1 dus|117000
+Sanitasi|Kran Air Rucika V2|Kuningan, finishing chrome 1/2 inch anti karat|35000
+Elektronik|Stop Kontak Philips Pro|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|49000
+Semen|Semen Padang PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|34000
+Cat|Cat Catylac Interior 25 Kg|Warna Abu Muda, cat tembok galon besar hemat proyek|596000
+Keramik|Keramik KIA 30x30|Marmer Matte, lantai teras dan ruang serbaguna, 1 dus|77000
+Sanitasi|Kloset Jongkok Paloma Lux|Keramik, putih porselen kuat dan mudah dibersih|495000
+Elektronik|MCB Listrik Shimizu Eco|10A, pengaman korsleting arus 1 fasa 2200VA|79000
+Semen|Semen Dynamix Acian|40 Kg, hasil halus tahan retak rambut dinding|96000
+Cat|Cat No Drop Interior 5 Kg|Warna Hijau, cat tembok dalam daya tutup tinggi|157000
+Keramik|Keramik Mulia 60x60|Kayu Glossy, granit lantai mewah ukuran besar, 1 dus|257000
+Sanitasi|Kloset Jongkok Rucika Pro|Keramik, putih porselen kuat dan mudah dibersih|515000
+Elektronik|Kabel NYM Broco SNI|3x2.5mm, tembaga murni isi 3 panjang 50 meter|636000
+Semen|Semen Tiga Roda Acian|40 Kg, hasil halus tahan retak rambut dinding|108000
+Cat|Cat Catylac Dasar 5 Kg|Warna Krem, cat alkali sealer sebelum cat utama|208000
+Keramik|Keramik Roman 40x40|Batu Alam Glossy, lantai ruang tamu mengkilap, 1 dus|83000
+Sanitasi|Shower Set Paloma Eco|Stainless, selang 1.5m tekanan air stabil halus|140000
+Elektronik|Pompa Air Hannochs SNI|125 Watt, pompa sumur dangkal otomatis daya kuat|784000
+Semen|Semen Putih Perekat|25 Kg, khusus pasang keramik dan granit lantai|101000
+Cat|Cat Jotun Interior 1 Kg|Warna Hitam, cat tembok dalam cepat kering|50000
+Keramik|Keramik Roman 25x40|Batu Alam Glossy, keramik dinding dapur dan kamar mandi, 1 dus|95000
+Sanitasi|Kran Air Paloma V2|Kuningan, finishing chrome 1/2 inch anti karat|110000
+Elektronik|Kabel NYM Makita Eco|3x2.5mm, tembaga murni isi 3 panjang 50 meter|484000
+Semen|Semen Garuda Acian|40 Kg, hasil halus tahan retak rambut dinding|91000
+Cat|Cat Avian Interior 25 Kg|Warna Putih, cat tembok galon besar hemat proyek|465000
+Keramik|Keramik Mulia 25x40|Marmer Glossy, keramik dinding dapur dan kamar mandi, 1 dus|89000
+Sanitasi|Floor Drain INA Std|Stainless, saringan pembuangan anti kecoa bau|97000
+Elektronik|Lampu LED Schneider Eco|12 Watt, cahaya putih terang hemat listrik 85%|40000
+Semen|Semen Tiga Roda Perekat|25 Kg, khusus pasang keramik dan granit lantai|112000
+Cat|Cat Mowilex Anti Bocor 4 Kg|Warna Coklat, pelapis kedap air elastis anti rembes|254000
+Keramik|Keramik Platinum 50x50|Batu Alam Matte, lantai rumah modern presisi, 1 dus|98000
+Sanitasi|Pipa PVC Rucika V2|4 Inch, panjang 4 meter tipe AW tebal tahan|175000
+Elektronik|Lampu LED Philips Pro|12 Watt, cahaya putih terang hemat listrik 85%|53000
+Semen|Semen Bosowa PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|39000
+Cat|Cat Jotun Interior 5 Kg|Warna Putih, cat tembok dalam daya tutup tinggi|193000
+Keramik|Keramik Milan 40x40|Minimalis Glossy, lantai ruang tamu mengkilap, 1 dus|65000
+Sanitasi|Wastafel Toto Std|Keramik, model gantung dinding lengkap bracket|1110000
+Elektronik|Lampu LED Hannochs Pro|12 Watt, cahaya putih terang hemat listrik 85%|49000
+Semen|Semen Conch OPC|50 Kg, mutu tinggi untuk konstruksi berat|70000
+Cat|Cat Nippon Interior 25 Kg|Warna Abu Muda, cat tembok galon besar hemat proyek|657000
+Keramik|Keramik Platinum 30x30|Terrazzo Matte, lantai teras dan ruang serbaguna, 1 dus|75000
+Sanitasi|Kran Air INA Std|Kuningan, finishing chrome 1/2 inch anti karat|175000
+Elektronik|Kabel NYM Bosch HD|3x2.5mm, tembaga murni isi 3 panjang 50 meter|600000
+Semen|Semen Tiga Roda PCC|40 Kg, kuat untuk cor beton dan struktur umum|62000
+Cat|Cat Aquaproof Anti Bocor 4 Kg|Warna Krem, pelapis kedap air elastis anti rembes|225000
+Keramik|Keramik KIA 25x40|Kayu Glossy, keramik dinding dapur dan kamar mandi, 1 dus|83000
+Sanitasi|Tangki Air San-Ei Eco|500 Liter, polietilen anti lumut dan anti UV|1415000
+Elektronik|Lampu LED Broco HD|18 Watt, cahaya putih terang untuk ruang luas|55000
+Semen|Semen Garuda PCC|40 Kg, kuat untuk cor beton dan struktur umum|54000
+Cat|Cat Dulux Interior 1 Kg|Warna Krem, cat tembok dalam cepat kering|45000
+Keramik|Keramik Roman 50x50|Polos Matte, lantai rumah modern presisi, 1 dus|85000
+Sanitasi|Kran Air INA Eco|Kuningan, finishing chrome 1/2 inch anti karat|130000
+Elektronik|Kabel NYM Sekai Eco|3x2.5mm, tembaga murni isi 3 panjang 50 meter|593000
+Semen|Semen Gresik PCC|3 Kg, kemasan praktis untuk perbaikan ringan|23000
+Cat|Cat Catylac Interior 1 Kg|Warna Krem, cat tembok dalam cepat kering|43000
+Keramik|Keramik Milan 25x40|Kayu Glossy, keramik dinding dapur dan kamar mandi, 1 dus|77000
+Sanitasi|Floor Drain Wasser V2|Stainless, saringan pembuangan anti kecoa bau|67000
+Elektronik|Pompa Air Shimizu Plus|125 Watt, pompa sumur dangkal otomatis daya kuat|752000
+Semen|Mortar Utama Acian|40 Kg, hasil halus tahan retak rambut dinding|89000
+Cat|Cat Dulux Interior 25 Kg|Warna Biru, cat tembok galon besar hemat proyek|688000
+Keramik|Keramik Uno 60x60|Minimalis Glossy, granit lantai mewah ukuran besar, 1 dus|247000
+Sanitasi|Floor Drain Onda Pro|Stainless, saringan pembuangan anti kecoa bau|37000
+Elektronik|MCB Listrik Shimizu Eco|10A, pengaman korsleting arus 1 fasa 2200VA|49000
+Semen|Semen Garuda Perekat|25 Kg, khusus pasang keramik dan granit lantai|120000
+Cat|Cat Avian Dasar 5 Kg|Warna Krem, cat alkali sealer sebelum cat utama|169000
+Keramik|Keramik Platinum 50x50|Polos Matte, lantai rumah modern presisi, 1 dus|121000
+Sanitasi|Shower Set Wavin Pro|Stainless, selang 1.5m tekanan air stabil halus|425000
+Elektronik|Kabel NYM Bosch HD|2x1.5mm, tembaga murni panjang 50 meter per roll|321000
+Semen|Mortar Utama PCC|40 Kg, kuat untuk cor beton dan struktur umum|64000
+Cat|Cat Mowilex Interior 1 Kg|Warna Coklat, cat tembok dalam cepat kering|61000
+Keramik|Keramik Ikad 40x40|Batu Alam Glossy, lantai ruang tamu mengkilap, 1 dus|107000
+Sanitasi|Kran Air Onda Pro|Kuningan, finishing chrome 1/2 inch anti karat|125000
+Elektronik|MCB Listrik Broco HD|10A, pengaman korsleting arus 1 fasa 2200VA|103000
+Semen|Semen Conch PCC|40 Kg, kuat untuk cor beton dan struktur umum|58000
+Cat|Cat Dulux Anti Bocor 4 Kg|Warna Putih, pelapis kedap air elastis anti rembes|261000
+Keramik|Keramik Milan 30x30|Polos Matte, lantai teras dan ruang serbaguna, 1 dus|79000
+Sanitasi|Pipa PVC Wavin Eco|4 Inch, panjang 4 meter tipe AW tebal tahan|145000
+Elektronik|MCB Listrik Philips SNI|10A, pengaman korsleting arus 1 fasa 2200VA|110000
+Semen|Semen Bosowa PCC|40 Kg, kuat untuk cor beton dan struktur umum|53000
+Cat|Cat Vinilex Dasar 5 Kg|Warna Krem, cat alkali sealer sebelum cat utama|155000
+Keramik|Keramik Ikad 60x60|Marmer Glossy, granit lantai mewah ukuran besar, 1 dus|228000
+Sanitasi|Floor Drain Wavin Pro|Stainless, saringan pembuangan anti kecoa bau|87000
+Elektronik|Saklar Hannochs SNI|Inbow, saklar tanam ganda bahan tahan panas|49000
+Semen|Semen Dynamix Acian|40 Kg, hasil halus tahan retak rambut dinding|103000
+Cat|Cat Vinilex Dasar 5 Kg|Warna Biru, cat alkali sealer sebelum cat utama|209000
+Keramik|Keramik Platinum 50x50|Kayu Matte, lantai rumah modern presisi, 1 dus|141000
+Sanitasi|Floor Drain Rucika Pro|Stainless, saringan pembuangan anti kecoa bau|47000
+Elektronik|Kabel NYM Broco SNI|2x1.5mm, tembaga murni panjang 50 meter per roll|267000
+Semen|Semen Putih PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|38000
+Cat|Cat Avian Interior 1 Kg|Warna Biru, cat tembok dalam cepat kering|41000
+Keramik|Keramik Habitat 25x40|Marmer Glossy, keramik dinding dapur dan kamar mandi, 1 dus|76000
+Sanitasi|Kran Air San-Ei Std|Kuningan, finishing chrome 1/2 inch anti karat|150000
+Elektronik|Lampu LED Panasonic SNI|18 Watt, cahaya putih terang untuk ruang luas|52000
+Semen|Semen Garuda Acian|40 Kg, hasil halus tahan retak rambut dinding|115000
+Cat|Cat Dulux Anti Bocor 4 Kg|Warna Gading, pelapis kedap air elastis anti rembes|185000
+Keramik|Keramik Arwana 50x50|Marmer Matte, lantai rumah modern presisi, 1 dus|125000
+Sanitasi|Kran Air Wavin Std|Kuningan, finishing chrome 1/2 inch anti karat|170000
+Elektronik|Exhaust Fan Schneider SNI|10 Inch, sirkulasi udara ruangan tidak berisik|469000
+Semen|Semen Bosowa PCC|1 Kg, kemasan eceran untuk tambalan kecil|7000
+Cat|Cat Catylac Anti Bocor 4 Kg|Warna Gading, pelapis kedap air elastis anti rembes|245000
+Keramik|Keramik Ikad 60x60|Minimalis Glossy, granit lantai mewah ukuran besar, 1 dus|145000
+Sanitasi|Pipa PVC Paloma Pro|4 Inch, panjang 4 meter tipe AW tebal tahan|135000
+Elektronik|Kabel NYM Hannochs Plus|2x1.5mm, tembaga murni panjang 50 meter per roll|313000
+Semen|Semen Padang OPC|50 Kg, mutu tinggi untuk konstruksi berat|75000
+Cat|Cat Vinilex Dasar 5 Kg|Warna Biru, cat alkali sealer sebelum cat utama|158000
+Keramik|Keramik Mulia 60x60|Terrazzo Glossy, granit lantai mewah ukuran besar, 1 dus|135000
+Sanitasi|Kloset Duduk Penguin Lux|Keramik, putih dual flush hemat air standar SNI|2820000
+Elektronik|Kabel NYM Eterna Plus|3x2.5mm, tembaga murni isi 3 panjang 50 meter|502000
+Semen|Semen Garuda Acian|40 Kg, hasil halus tahan retak rambut dinding|91000
+Cat|Cat No Drop Dasar 5 Kg|Warna Coklat, cat alkali sealer sebelum cat utama|175000
+Keramik|Keramik Mulia 50x50|Batu Alam Matte, lantai rumah modern presisi, 1 dus|96000
+Sanitasi|Kloset Duduk Royal V2|Keramik, putih dual flush hemat air standar SNI|2695000
+Elektronik|Saklar Makita Pro|Inbow, saklar tanam ganda bahan tahan panas|32000
+Semen|Semen Tiga Roda PCC|40 Kg, kuat untuk cor beton dan struktur umum|60000
+Cat|Cat Vinilex Interior 1 Kg|Warna Gading, cat tembok dalam cepat kering|50000
+Keramik|Keramik Mulia 30x30|Kayu Matte, lantai teras dan ruang serbaguna, 1 dus|70000
+Sanitasi|Wastafel Rucika Eco|Keramik, model gantung dinding lengkap bracket|400000
+Elektronik|Lampu LED Panasonic HD|18 Watt, cahaya putih terang untuk ruang luas|77000
+Semen|Semen Putih OPC|50 Kg, mutu tinggi untuk konstruksi berat|67000
+Cat|Cat Jotun Eksterior 2.5 Kg|Warna Krem, tahan cuaca panas hujan dan anti jamur|188000
+Keramik|Keramik Asia Tile 25x40|Marmer Glossy, keramik dinding dapur dan kamar mandi, 1 dus|66000
+Sanitasi|Floor Drain Wavin Eco|Stainless, saringan pembuangan anti kecoa bau|82000
+Elektronik|Lampu LED Eterna HD|12 Watt, cahaya putih terang hemat listrik 85%|59000
+Semen|Semen Gresik PCC|5 Kg, serbaguna untuk pekerjaan rumah tangga|36000
+Cat|Cat Nippon Interior 1 Kg|Warna Krem, cat tembok dalam cepat kering|70000
+Keramik|Keramik Platinum 30x30|Terrazzo Matte, lantai teras dan ruang serbaguna, 1 dus|80000
+Sanitasi|Shower Set San-Ei Lux|Stainless, selang 1.5m tekanan air stabil halus|140000
+Elektronik|Lampu LED Eterna Plus|18 Watt, cahaya putih terang untuk ruang luas|40000
+Semen|Semen Garuda PCC|40 Kg, kuat untuk cor beton dan struktur umum|68000
+Cat|Cat Propan Anti Bocor 4 Kg|Warna Krem, pelapis kedap air elastis anti rembes|199000
+Keramik|Keramik Arwana 20x20|Kayu Kasar, anti slip untuk lantai kamar mandi, 1 dus|50000
+Sanitasi|Kran Air San-Ei Lux|Kuningan, finishing chrome 1/2 inch anti karat|115000
+Elektronik|Lampu LED Schneider Eco|12 Watt, cahaya putih terang hemat listrik 85%|24000
+Semen|Mortar Utama PCC|1 Kg, kemasan eceran untuk tambalan kecil|12000
+Cat|Cat Vinilex Kayu Besi 1 Kg|Warna Abu Muda, hasil kilap anti karat dan tahan gores|106000
+Keramik|Keramik Uno 30x30|Marmer Matte, lantai teras dan ruang serbaguna, 1 dus|76000
+Sanitasi|Pipa PVC Royal Std|4 Inch, panjang 4 meter tipe AW tebal tahan|230000
+Elektronik|Lampu LED Sekai HD|18 Watt, cahaya putih terang untuk ruang luas|47000
+Semen|Semen Putih PCC|3 Kg, kemasan praktis untuk perbaikan ringan|21000
+Cat|Cat Propan Interior 5 Kg|Warna Biru, cat tembok dalam daya tutup tinggi|128000
+Keramik|Keramik Platinum 25x40|Batu Alam Glossy, keramik dinding dapur dan kamar mandi, 1 dus|71000
+Sanitasi|Floor Drain Wasser Pro|Stainless, saringan pembuangan anti kecoa bau|47000
+Elektronik|Kabel NYM Sekai Pro|3x2.5mm, tembaga murni isi 3 panjang 50 meter|737000
+Semen|Semen Tiga Roda PCC|3 Kg, kemasan praktis untuk perbaikan ringan|27000
+Cat|Cat Avian Anti Bocor 4 Kg|Warna Gading, pelapis kedap air elastis anti rembes|212000
+Keramik|Keramik Ikad 50x50|Batu Alam Matte, lantai rumah modern presisi, 1 dus|111000
+Sanitasi|Kran Air San-Ei V2|Kuningan, finishing chrome 1/2 inch anti karat|65000
+Elektronik|Kabel NYM Schneider SNI|2x1.5mm, tembaga murni panjang 50 meter per roll|404000
+Semen|Semen Gresik PCC|1 Kg, kemasan eceran untuk tambalan kecil|5000
+Cat|Cat Aquaproof Eksterior 2.5 Kg|Warna Gading, tahan cuaca panas hujan dan anti jamur|268000
+Keramik|Keramik Milan 30x30|Kayu Matte, lantai teras dan ruang serbaguna, 1 dus|85000
+Sanitasi|Kloset Jongkok Penguin Std|Keramik, putih porselen kuat dan mudah dibersih|330000
+Elektronik|Lampu LED Panasonic Eco|12 Watt, cahaya putih terang hemat listrik 85%|35000
+Semen|Semen Conch OPC|50 Kg, mutu tinggi untuk konstruksi berat|66000
+Cat|Cat Vinilex Eksterior 2.5 Kg|Warna Hitam, tahan cuaca panas hujan dan anti jamur|247000
+Keramik|Keramik Uno 40x40|Marmer Glossy, lantai ruang tamu mengkilap, 1 dus|73000
+Sanitasi|Floor Drain Royal V2|Stainless, saringan pembuangan anti kecoa bau|107000
+Elektronik|Kabel NYM Philips Plus|2x1.5mm, tembaga murni panjang 50 meter per roll|294000
+Semen|Semen Putih PCC|40 Kg, kuat untuk cor beton dan struktur umum|68000
+Cat|Cat Propan Anti Bocor 4 Kg|Warna Abu Muda, pelapis kedap air elastis anti rembes|187000
+Keramik|Keramik Habitat 25x40|Polos Glossy, keramik dinding dapur dan kamar mandi, 1 dus|59000
+Sanitasi|Kloset Jongkok INA Std|Keramik, putih porselen kuat dan mudah dibersih|320000
+Elektronik|MCB Listrik Hannochs HD|10A, pengaman korsleting arus 1 fasa 2200VA|46000
+Semen|Semen Padang OPC|50 Kg, mutu tinggi untuk konstruksi berat|83000
+Cat|Cat Vinilex Dasar 5 Kg|Warna Hijau, cat alkali sealer sebelum cat utama|155000
+Keramik|Keramik Milan 40x40|Terrazzo Glossy, lantai ruang tamu mengkilap, 1 dus|91000
+Sanitasi|Pipa PVC Penguin V2|4 Inch, panjang 4 meter tipe AW tebal tahan|135000
+Elektronik|MCB Listrik Philips SNI|10A, pengaman korsleting arus 1 fasa 2200VA|99000
+Semen|Semen Dynamix Perekat|25 Kg, khusus pasang keramik dan granit lantai|124000
+Cat|Cat No Drop Interior 25 Kg|Warna Krem, cat tembok galon besar hemat proyek|771000
+Keramik|Keramik Roman 25x40|Minimalis Glossy, keramik dinding dapur dan kamar mandi, 1 dus|88000
+Sanitasi|Floor Drain Wavin V2|Stainless, saringan pembuangan anti kecoa bau|82000
+Elektronik|Kabel NYM Shimizu Eco|2x1.5mm, tembaga murni panjang 50 meter per roll|418000
+Semen|Semen Bosowa PCC|1 Kg, kemasan eceran untuk tambalan kecil|9000
+Cat|Cat Aquaproof Anti Bocor 4 Kg|Warna Hitam, pelapis kedap air elastis anti rembes|196000
+Keramik|Keramik KIA 25x40|Marmer Glossy, keramik dinding dapur dan kamar mandi, 1 dus|87000
+Sanitasi|Wastafel San-Ei Pro|Keramik, model gantung dinding lengkap bracket|540000
+Elektronik|Lampu LED Sekai Eco|12 Watt, cahaya putih terang hemat listrik 85%|31000
+Semen|Semen Conch OPC|50 Kg, mutu tinggi untuk konstruksi berat|80000
+Cat|Cat Nippon Interior 1 Kg|Warna Hitam, cat tembok dalam cepat kering|73000
+Keramik|Keramik Habitat 50x50|Marmer Matte, lantai rumah modern presisi, 1 dus|88000
+Sanitasi|Pipa PVC Royal Pro|4 Inch, panjang 4 meter tipe AW tebal tahan|145000
+Elektronik|Lampu LED Eterna Pro|12 Watt, cahaya putih terang hemat listrik 85%|24000
+Semen|Semen Garuda Perekat|25 Kg, khusus pasang keramik dan granit lantai|100000
+Cat|Cat Vinilex Interior 25 Kg|Warna Krem, cat tembok galon besar hemat proyek|723000
+Keramik|Keramik Roman 20x20|Batu Alam Kasar, anti slip untuk lantai kamar mandi, 1 dus|67000
+Sanitasi|Wastafel Wavin Pro|Keramik, model gantung dinding lengkap bracket|900000
+Elektronik|Lampu LED Hannochs Pro|18 Watt, cahaya putih terang untuk ruang luas|58000
+Semen|Semen Putih PCC|1 Kg, kemasan eceran untuk tambalan kecil|9000
+Cat|Cat Jotun Kayu Besi 1 Kg|Warna Biru, hasil kilap anti karat dan tahan gores|97000
+Keramik|Keramik Ikad 20x20|Terrazzo Kasar, anti slip untuk lantai kamar mandi, 1 dus|66000
+Sanitasi|Shower Set INA Std|Stainless, selang 1.5m tekanan air stabil halus|335000
+Elektronik|Kabel NYM Shimizu SNI|3x2.5mm, tembaga murni isi 3 panjang 50 meter|542000
+Semen|Semen Bosowa Perekat|25 Kg, khusus pasang keramik dan granit lantai|119000
+Cat|Cat Dulux Eksterior 2.5 Kg|Warna Hitam, tahan cuaca panas hujan dan anti jamur|235000
+Keramik|Keramik Mulia 30x30|Polos Matte, lantai teras dan ruang serbaguna, 1 dus|61000
+Sanitasi|Pipa PVC Toto Pro|4 Inch, panjang 4 meter tipe AW tebal tahan|230000
+Elektronik|MCB Listrik Panasonic HD|10A, pengaman korsleting arus 1 fasa 2200VA|65000
+Semen|Semen Tiga Roda Plester|40 Kg, daya rekat tinggi untuk pasangan bata|70000
+Cat|Cat No Drop Eksterior 20 Kg|Warna Biru, pelindung dinding luar tahan lama|1450000
+Keramik|Keramik Asia Tile 60x60|Terrazzo Glossy, granit lantai mewah ukuran besar, 1 dus|252000
+Sanitasi|Shower Set Penguin V2|Stainless, selang 1.5m tekanan air stabil halus|255000
+Elektronik|Lampu LED Philips Pro|12 Watt, cahaya putih terang hemat listrik 85%|59000
+Semen|Semen Tonasa Plester|40 Kg, daya rekat tinggi untuk pasangan bata|74000
+Cat|Cat Mowilex Dasar 5 Kg|Warna Hitam, cat alkali sealer sebelum cat utama|209000
+Keramik|Keramik Roman 50x50|Minimalis Matte, lantai rumah modern presisi, 1 dus|97000
+Sanitasi|Kloset Jongkok Paloma Lux|Keramik, putih porselen kuat dan mudah dibersih|540000
+Elektronik|Kabel NYM Philips Plus|3x2.5mm, tembaga murni isi 3 panjang 50 meter|522000
+Semen|Mortar Utama Perekat|25 Kg, khusus pasang keramik dan granit lantai|108000
+Cat|Cat Jotun Eksterior 20 Kg|Warna Hijau, pelindung dinding luar tahan lama|872000
+Keramik|Keramik Platinum 25x40|Kayu Glossy, keramik dinding dapur dan kamar mandi, 1 dus|87000
+Sanitasi|Kloset Duduk Paloma V2|Keramik, putih dual flush hemat air standar SNI|2055000
+Elektronik|Pompa Air Panasonic SNI|125 Watt, pompa sumur dangkal otomatis daya kuat|698000
+Semen|Semen Gresik Acian|40 Kg, hasil halus tahan retak rambut dinding|84000
+Cat|Cat No Drop Interior 5 Kg|Warna Coklat, cat tembok dalam daya tutup tinggi|136000
+Keramik|Keramik Habitat 40x40|Batu Alam Glossy, lantai ruang tamu mengkilap, 1 dus|59000
+Sanitasi|Tangki Air Penguin Std|500 Liter, polietilen anti lumut dan anti UV|890000
+Elektronik|Lampu LED Schneider Eco|18 Watt, cahaya putih terang untuk ruang luas|93000
+Semen|Semen Conch PCC|3 Kg, kemasan praktis untuk perbaikan ringan|28000
+Cat|Cat Mowilex Interior 1 Kg|Warna Putih, cat tembok dalam cepat kering|52000
+Keramik|Keramik Habitat 60x60|Terrazzo Glossy, granit lantai mewah ukuran besar, 1 dus|152000
+Sanitasi|Floor Drain Onda V2|Stainless, saringan pembuangan anti kecoa bau|82000
+Elektronik|Saklar Schneider Eco|Inbow, saklar tanam ganda bahan tahan panas|42000
+Semen|Semen Tonasa Acian|40 Kg, hasil halus tahan retak rambut dinding|96000
+Cat|Cat Aquaproof Interior 5 Kg|Warna Coklat, cat tembok dalam daya tutup tinggi|118000
+Keramik|Keramik Platinum 50x50|Minimalis Matte, lantai rumah modern presisi, 1 dus|90000
+Sanitasi|Kran Air Onda V2|Kuningan, finishing chrome 1/2 inch anti karat|95000
+Elektronik|Lampu LED Shimizu SNI|12 Watt, cahaya putih terang hemat listrik 85%|61000
+Semen|Semen Putih Perekat|25 Kg, khusus pasang keramik dan granit lantai|121000
+Cat|Cat Propan Interior 1 Kg|Warna Biru, cat tembok dalam cepat kering|45000
+Keramik|Keramik Habitat 25x40|Kayu Glossy, keramik dinding dapur dan kamar mandi, 1 dus|67000
+Sanitasi|Pipa PVC Onda Std|4 Inch, panjang 4 meter tipe AW tebal tahan|240000
+Elektronik|Exhaust Fan Philips HD|10 Inch, sirkulasi udara ruangan tidak berisik|473000
+Semen|Semen Putih Acian|40 Kg, hasil halus tahan retak rambut dinding|84000
+Cat|Cat Catylac Interior 5 Kg|Warna Gading, cat tembok dalam daya tutup tinggi|168000
+Keramik|Keramik Uno 60x60|Minimalis Glossy, granit lantai mewah ukuran besar, 1 dus|229000
+Sanitasi|Kloset Duduk San-Ei Pro|Keramik, putih dual flush hemat air standar SNI|1595000
+Elektronik|Stop Kontak Broco HD|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|71000
+Semen|Mortar Utama PCC|1 Kg, kemasan eceran untuk tambalan kecil|8000
+Cat|Cat No Drop Kayu Besi 1 Kg|Warna Putih, hasil kilap anti karat dan tahan gores|72000
+Keramik|Keramik Milan 60x60|Terrazzo Glossy, granit lantai mewah ukuran besar, 1 dus|224000
+Sanitasi|Tangki Air Wavin Lux|500 Liter, polietilen anti lumut dan anti UV|1405000
+Elektronik|Kabel NYM Schneider HD|2x1.5mm, tembaga murni panjang 50 meter per roll|312000
+Semen|Semen Gresik PCC|1 Kg, kemasan eceran untuk tambalan kecil|7000
+Cat|Cat Jotun Eksterior 20 Kg|Warna Hitam, pelindung dinding luar tahan lama|1259000
+Keramik|Keramik Arwana 50x50|Minimalis Matte, lantai rumah modern presisi, 1 dus|117000
+Sanitasi|Kloset Jongkok Paloma V2|Keramik, putih porselen kuat dan mudah dibersih|575000
+Elektronik|Lampu LED Shimizu Eco|12 Watt, cahaya putih terang hemat listrik 85%|45000
+Semen|Semen Garuda Perekat|25 Kg, khusus pasang keramik dan granit lantai|106000
+Cat|Cat Propan Eksterior 2.5 Kg|Warna Hitam, tahan cuaca panas hujan dan anti jamur|214000
+Keramik|Keramik Uno 20x20|Minimalis Kasar, anti slip untuk lantai kamar mandi, 1 dus|70000
+Sanitasi|Pipa PVC Wasser Lux|4 Inch, panjang 4 meter tipe AW tebal tahan|235000
+Elektronik|Kabel NYM Makita Pro|2x1.5mm, tembaga murni panjang 50 meter per roll|338000
+Semen|Semen Conch Plester|40 Kg, daya rekat tinggi untuk pasangan bata|73000
+Cat|Cat Catylac Anti Bocor 4 Kg|Warna Krem, pelapis kedap air elastis anti rembes|194000
+Keramik|Keramik KIA 25x40|Marmer Glossy, keramik dinding dapur dan kamar mandi, 1 dus|62000
+Sanitasi|Floor Drain Toto Eco|Stainless, saringan pembuangan anti kecoa bau|72000
+Elektronik|Saklar Schneider SNI|Inbow, saklar tanam ganda bahan tahan panas|23000
+Semen|Semen Tonasa Plester|40 Kg, daya rekat tinggi untuk pasangan bata|97000
+Cat|Cat Vinilex Eksterior 2.5 Kg|Warna Krem, tahan cuaca panas hujan dan anti jamur|190000
+Keramik|Keramik Ikad 60x60|Terrazzo Glossy, granit lantai mewah ukuran besar, 1 dus|148000
+Sanitasi|Tangki Air San-Ei Pro|500 Liter, polietilen anti lumut dan anti UV|1000000
+Elektronik|Lampu LED Broco Pro|12 Watt, cahaya putih terang hemat listrik 85%|35000
+Semen|Semen Bosowa OPC|50 Kg, mutu tinggi untuk konstruksi berat|82000
+Cat|Cat Mowilex Eksterior 2.5 Kg|Warna Gading, tahan cuaca panas hujan dan anti jamur|181000
+Keramik|Keramik Ikad 30x30|Batu Alam Matte, lantai teras dan ruang serbaguna, 1 dus|63000
+Sanitasi|Kran Air San-Ei Std|Kuningan, finishing chrome 1/2 inch anti karat|75000
+Elektronik|Lampu LED Hannochs SNI|18 Watt, cahaya putih terang untuk ruang luas|95000
+Semen|Semen Dynamix PCC|40 Kg, kuat untuk cor beton dan struktur umum|58000
+Cat|Cat Mowilex Anti Bocor 4 Kg|Warna Gading, pelapis kedap air elastis anti rembes|206000
+Keramik|Keramik Asia Tile 30x30|Marmer Matte, lantai teras dan ruang serbaguna, 1 dus|73000
+Sanitasi|Shower Set Paloma Eco|Stainless, selang 1.5m tekanan air stabil halus|175000
+Elektronik|Stop Kontak Bosch SNI|4 Lubang, dilengkapi saklar dan kabel 1.5 meter|80000
+Semen|Semen Gresik Acian|40 Kg, hasil halus tahan retak rambut dinding|115000
+Cat|Cat Dulux Interior 25 Kg|Warna Abu Muda, cat tembok galon besar hemat proyek|493000
+Keramik|Keramik Roman 50x50|Marmer Matte, lantai rumah modern presisi, 1 dus|112000
+Sanitasi|Wastafel Onda Pro|Keramik, model gantung dinding lengkap bracket|1110000
+Elektronik|Pompa Air Eterna HD|125 Watt, pompa sumur dangkal otomatis daya kuat|818000
+Semen|Semen Putih Plester|40 Kg, daya rekat tinggi untuk pasangan bata|79000
+Cat|Cat Jotun Interior 1 Kg|Warna Biru, cat tembok dalam cepat kering|71000
+Keramik|Keramik Uno 40x40|Batu Alam Glossy, lantai ruang tamu mengkilap, 1 dus|106000
+Sanitasi|Tangki Air San-Ei Lux|500 Liter, polietilen anti lumut dan anti UV|1450000
+Elektronik|Lampu LED Shimizu Pro|18 Watt, cahaya putih terang untuk ruang luas|51000
+Semen|Semen Tiga Roda Plester|40 Kg, daya rekat tinggi untuk pasangan bata|93000
+Cat|Cat Mowilex Interior 5 Kg|Warna Abu Muda, cat tembok dalam daya tutup tinggi|155000
+Keramik|Keramik KIA 50x50|Kayu Matte, lantai rumah modern presisi, 1 dus|136000
+Sanitasi|Kran Air Onda Pro|Kuningan, finishing chrome 1/2 inch anti karat|165000
+Elektronik|Exhaust Fan Makita SNI|10 Inch, sirkulasi udara ruangan tidak berisik|263000
+Semen|Semen Garuda OPC|50 Kg, mutu tinggi untuk konstruksi berat|78000
+Cat|Cat Vinilex Kayu Besi 1 Kg|Warna Putih, hasil kilap anti karat dan tahan gores|93000
+Keramik|Keramik Asia Tile 25x40|Polos Glossy, keramik dinding dapur dan kamar mandi, 1 dus|92000
+Sanitasi|Tangki Air Toto Std|500 Liter, polietilen anti lumut dan anti UV|1115000
+Elektronik|Kabel NYM Bosch Plus|3x2.5mm, tembaga murni isi 3 panjang 50 meter|709000
+Semen|Semen Bosowa PCC|3 Kg, kemasan praktis untuk perbaikan ringan|27000
+Cat|Cat Jotun Dasar 5 Kg|Warna Gading, cat alkali sealer sebelum cat utama|157000
+Keramik|Keramik Arwana 25x40|Batu Alam Glossy, keramik dinding dapur dan kamar mandi, 1 dus|79000
+Sanitasi|Kloset Duduk Paloma Pro|Keramik, putih dual flush hemat air standar SNI|1780000
+Elektronik|Exhaust Fan Shimizu Eco|10 Inch, sirkulasi udara ruangan tidak berisik|484000
