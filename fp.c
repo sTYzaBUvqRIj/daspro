@@ -97,7 +97,39 @@ typedef enum _virtualkey
     vkey_down = 1003
 } virtualkey;
 
-int readKey(void)
+void readLine(char* buf, const size_t size)
+{
+    fflush(stdout);
+    if (!fgets(buf, (int)size, stdin)) {
+        buf[0] = 0;
+        return;
+    }
+    size_t len = strlen(buf);
+    if (len > 0 && buf[len - 1] == '\n') {
+        buf[len - 1] = 0;
+        if (len > 1 && buf[len - 2] == '\r')
+            buf[len - 2] = 0;
+    } else {
+        int ch;
+        while ((ch = getchar()) != '\n' && ch != EOF);
+    }
+    for (char* k = buf; *k != 0; ++k)
+        if (*k == '|') *k = '-';
+}
+
+int parseInt(const char* str, long long int* out)
+{
+    if (!str || str[0] == 0)
+        return 0;
+    char* end = NULL;
+    long long val = strtoll(str, &end, 10);
+    if (end == str || *end != 0 || val < 0)
+        return 0;
+    *out = val;
+    return 1;
+}
+
+int readKey()
 {
     fflush(stdout);
 #if defined(_WIN32)
@@ -139,8 +171,10 @@ int readKey(void)
                 result = 0x1B;
             }
         } else {
-            int ci = c;
-            result = isalnum(ci) ? tolower(ci) : ci;
+            if (c == '\n' || c == '\r')
+                result = vkey_enter;
+            else
+                result = isalnum(c) ? tolower(c) : c;
         }
     }
     tcsetattr(STDIN_FILENO, TCSANOW, &saved);
@@ -451,9 +485,7 @@ void showMenu()
             printAttr(cattr_bold, "Masukkan nama item: (tidak boleh kosong)\n");
             memset(inputNamaItem, 0, sizeof(inputNamaItem));
             
-            fflush(stdout);
-            scanf("%31[^\n]", inputNamaItem);
-            fflush(stdin);
+            readLine(inputNamaItem, 32);
             if (inputNamaItem[0] == 0) {
                 error = "Nama item tidak boleh kosong!";
                 insertPage = 0;
@@ -467,11 +499,7 @@ void showMenu()
         case 2: {
             printAttr(cattr_bold, "Masukkan deskripsi item:\n");
             memset(inputDeskripsi, 0, sizeof(inputDeskripsi));
-
-            fflush(stdout);
-            scanf("%63[^\n]", inputDeskripsi);
-            fflush(stdin);
-            
+            readLine(inputDeskripsi, 64);
             for (char* k = inputDeskripsi; *k != 0; ++k)
                 if (*k == '|') *k = '-';
             ++insertPage;
@@ -481,12 +509,8 @@ void showMenu()
             memset(inputHarga_str, 0, sizeof(inputHarga_str));
             inputHarga = 0;
             
-            fflush(stdout);
-            scanf("%31[^\n]", inputHarga_str);
-            fflush(stdin);
-            
-            inputHarga = strtoull(inputHarga_str, NULL, 10);
-            if (inputHarga >= 0) {
+            readLine(inputHarga_str, 64);
+            if (parseInt(inputHarga_str, &inputHarga) && inputHarga >= 0) {
                 if (inputHarga_str[0] != 0 && !isdigit(inputHarga_str[0])) {
                     error = "Harga harus berupa bilangan positif!";
                     insertPage = 0;
@@ -495,7 +519,7 @@ void showMenu()
                     ++insertPage;
             }
             else
-                error = "Harga tidak boleh bernilai negatif!";
+                error = "Harga invalid!";
         } break;
         case 4: {
             printAttr(cattr_bold, "Finalisasi? [Y/N]\n");
@@ -663,8 +687,8 @@ void showMenu()
                 memset(inputNamaItem, 0, sizeof(inputNamaItem));
                 
                 fflush(stdout);
-                scanf("%31[^\n]", inputNamaItem);
                 fflush(stdin);
+                scanf("%31[^\n]", inputNamaItem);
                 
                 if (inputNamaItem[0] == 0)
                     error = "Nama item tidak boleh kosong!";
@@ -682,8 +706,8 @@ void showMenu()
                 memset(inputDeskripsi, 0, sizeof(inputDeskripsi));
                 
                 fflush(stdout);
-                scanf("%63[^\n]", inputDeskripsi);
                 fflush(stdin);
+                scanf("%63[^\n]", inputDeskripsi);
                 
                 for (char* k = inputDeskripsi; *k != 0; ++k)
                     if (*k == '|') *k = '-';
@@ -697,8 +721,8 @@ void showMenu()
                 memset(inputHarga_str, 0, sizeof(inputHarga_str));
                 inputHarga = 0;
                 fflush(stdout);
-                scanf("%31[^\n]", inputHarga_str);
                 fflush(stdin);
+                scanf("%31[^\n]", inputHarga_str);
 
                 inputHarga = strtoull(inputHarga_str, NULL, 10);
                 if (inputHarga >= 0) {
