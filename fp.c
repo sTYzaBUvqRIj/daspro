@@ -483,8 +483,6 @@ void showMenu()
         } break;
         case 1: {
             printAttr(cattr_bold, "Masukkan nama item: (tidak boleh kosong)\n");
-            memset(inputNamaItem, 0, sizeof(inputNamaItem));
-            
             readLine(inputNamaItem, 32);
             if (inputNamaItem[0] == 0) {
                 error = "Nama item tidak boleh kosong!";
@@ -498,7 +496,6 @@ void showMenu()
         } break;
         case 2: {
             printAttr(cattr_bold, "Masukkan deskripsi item:\n");
-            memset(inputDeskripsi, 0, sizeof(inputDeskripsi));
             readLine(inputDeskripsi, 64);
             for (char* k = inputDeskripsi; *k != 0; ++k)
                 if (*k == '|') *k = '-';
@@ -506,9 +503,6 @@ void showMenu()
         } break;
         case 3: {
             printAttr(cattr_bold, "Masukkan harga item:\n");
-            memset(inputHarga_str, 0, sizeof(inputHarga_str));
-            inputHarga = 0;
-            
             readLine(inputHarga_str, 64);
             if (parseInt(inputHarga_str, &inputHarga) && inputHarga >= 0) {
                 if (inputHarga_str[0] != 0 && !isdigit(inputHarga_str[0])) {
@@ -684,12 +678,7 @@ void showMenu()
             switch (modifyIndex) {
             case 0: {
                 printAttr(cattr_bold, "nama item baru:\n");
-                memset(inputNamaItem, 0, sizeof(inputNamaItem));
-                
-                fflush(stdout);
-                fflush(stdin);
-                scanf("%31[^\n]", inputNamaItem);
-                
+                readLine(inputNamaItem, 32);
                 if (inputNamaItem[0] == 0)
                     error = "Nama item tidak boleh kosong!";
                 else {
@@ -703,12 +692,7 @@ void showMenu()
             } break;
             case 1: {
                 printAttr(cattr_bold, "Deskripsi lama: %s\nDeskripsi baru:\n", data->deskripsi);
-                memset(inputDeskripsi, 0, sizeof(inputDeskripsi));
-                
-                fflush(stdout);
-                fflush(stdin);
-                scanf("%63[^\n]", inputDeskripsi);
-                
+                readLine(inputDeskripsi, 64);
                 for (char* k = inputDeskripsi; *k != 0; ++k)
                     if (*k == '|') *k = '-';
                 if (data->deskripsi)
@@ -718,14 +702,8 @@ void showMenu()
             } break;
             case 2: {
                 printAttr(cattr_bold, "Harga lama: Rp. %lld\nMasukkan harga item baru:\n", data->harga);
-                memset(inputHarga_str, 0, sizeof(inputHarga_str));
-                inputHarga = 0;
-                fflush(stdout);
-                fflush(stdin);
-                scanf("%31[^\n]", inputHarga_str);
-
-                inputHarga = strtoull(inputHarga_str, NULL, 10);
-                if (inputHarga >= 0) {
+                readLine(inputHarga_str, 32);
+                if (parseInt(inputHarga_str, &inputHarga) && inputHarga >= 0) {
                     if (inputHarga_str[0] != 0 && !isdigit(inputHarga_str[0]))
                         error = "Harga harus berupa bilangan bulat positif!";
                     else {
